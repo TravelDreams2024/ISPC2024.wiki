@@ -39,7 +39,7 @@ Cascallares, Facundo
 ### Encuentro 20/04
 
 * Presentación de posible maqueta.
-* Debate sobre nombre, logo y colores para mejorar la accesibilidad.
+* Debate sobre la estética, nombre, logo y colores para mejorar la accesibilidad.
 * Definimos los aspectos más relevantes del protecto web.
 * Definimos el entorno de trabajo.
 
