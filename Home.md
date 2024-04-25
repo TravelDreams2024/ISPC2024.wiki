@@ -1,6 +1,4 @@
-# PROYECTO Travel Dreams | Técnicatura Superior en Desarrollo Web y Aplicaciones Digitales del ISPC.
-
-## Proyecto integrador del módulo Programador Web - TSDWAD - 2023
+# PROYECTO Travel Dreams | Proyecto integrador del módulo Programador Web - TSDWAD - Cohorte 2023.
 
 ### Scrum Master: 
 Soto Valenzuela, Juan Gabriel  
