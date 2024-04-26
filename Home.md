@@ -1,7 +1,8 @@
 ##  PROYECTO Travel Dreams | Proyecto integrador del módulo Programador Web - TSDWAD - Cohorte 2023.
-
-# Definición del proyecto:
+*  Definición del proyecto:
 Ofrecer una App. Web, donde se encuentren paquetes de viajes, con una galería de imágenes detallando destino y precio, en el que los clientes puedan logearse con su usuario y realizar compras mediante el carrito de compras, eligiendo el método de pago. El administrador del sitio, debe poder ingresar para agregar, actualizar y eliminar los elementos ofrecidos en la misma.
+
+***
 
 # Integrantes
 * Cantarino, Emmanuel  
