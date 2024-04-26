@@ -81,6 +81,7 @@ Juan Soto comienza a trabajar en la instalación de DJANGO para dedicarse al bac
 Tercera Reunión y Cuarta; ambas realizadas por Google Meet, se detalla contenido en el primer apartado más arriba.
 Se registro algunos inconvenientes en la clonación del proyecto en el equipo de Romina, quien luego pudo dar con la solución.
 Se eliminó la carpeta "old" que contenía información del proyecto anterior, y en su lugar, se especificó link de repositorio en el readme y wiki del repositorio para su eventual consulta, con el fin de mantener limpio nuestra área de trabajo y evitar exceso de información sin utilizar.
+Romina dió inicio a la edición de la Wiki, descripción del proyecto y categorías del Kanban. 
 Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio completando la Wiki (Juan) y otra parte trabajando en la finalización del IEEE (Romina, Facundo, Claudio)
 
 ***
