@@ -28,7 +28,7 @@ Ramos, Fernando
 Presentes:  
 Valenzuela, Juan Gabriel Soto  
 Fernandez, Claudio Ranses  
-Romina Gabriela Navarrete  
+Navarrete, Romina Gabriela  
 Oro, Elias  
 González, Natalia  
 Cascallares, Facundo  
@@ -44,7 +44,7 @@ Cascallares, Facundo
 Presentes:  
 Valenzuela, Juan Gabriel Soto  
 Fernandez, Claudio Ranses  
-Romina Gabriela Navarrete  
+Navarrete, Romina Gabriela
 Oro, Elias  
 González, Natalia  
 Cascallares, Facundo  
