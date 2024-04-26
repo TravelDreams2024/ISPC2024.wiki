@@ -28,6 +28,10 @@ _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
 ### 9-4: 
 Inicio de grupo de trabajo; se armó grupo de WhatsApp y presentaron los primeros integrantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete, Natalia Gonzalez, Elias Oro, Juan G.Soto Valenzuela. Se expusieron posibles ideas de proyectos a seguir y breve introducción de cada uno de los integrantes del proyecto. Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto. Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github) ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
 
+***
+
+
+**SPRINT DAILLYS:**
 ### 10-4: 
 Se puso encuesta en WhatsApp sobre la disponibilidad horaria para realizar la primera reunión Grupal. Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. Se incorporó al equipo el desarrollador Ariel Fernando Ortiz.
 
