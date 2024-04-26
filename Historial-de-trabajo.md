@@ -36,7 +36,7 @@ Inicio de grupo de trabajo; se armó grupo de WhatsApp y presentaron los primero
 Se puso encuesta en WhatsApp sobre la disponibilidad horaria para realizar la primera reunión Grupal. Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. Se incorporó al equipo el desarrollador Ariel Fernando Ortiz.
 
 ### 11-4: 
-Se incorpora al grupo de trabajo Fernando Ramos, se debatió un poco sobre tecnologías de trabajo, inteligencia artificial y el papel importante que juega como herramienta de trabajo.
+Se incorpora al grupo de trabajo Fernando Ramos, avisó que trabaja con horarios rotativos. se debatió un poco sobre tecnologías de trabajo, inteligencia artificial y el papel importante que juega como herramienta de trabajo.
 
 ### 12-4: 
 Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones y modificaciones podrían realizarse. Luego de aclarar dudas tras participar de la clase de proyecto integrador, comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar.
@@ -51,7 +51,7 @@ Creación del repositorio de trabajo, se enviaron las invitaciones de colaborado
 Se presentaron algunas dificultades en la utilización de Github en algunos integrantes, pero fueron resueltos. Se sigue revisando documentación y material externo para afrontar el proyecto.
 
 ### 16-4:
-Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde. Se editó formulario de equipo agregando a los nuevos integrantes. Uno de los miembros del equipo, Fernando Ariel Ortiz, estaba con dengue. Aclaración de dudas en clase de Proyecto Integrador. Puesta en común sobre qué versiones de programas utilizar para evitar conflictos entre todos.
+Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde. Se editó formulario de equipo agregando a los nuevos integrantes. Uno de los miembros del equipo, Fernando Ramos, estaba con dengue. Aclaración de dudas en clase de Proyecto Integrador. Puesta en común sobre qué versiones de programas utilizar para evitar conflictos entre todos.
 
 ### 17-4:
 Vista previa de designación de roles de trabajo en el proyecto: FrontEnd/Backend/Documentación.
@@ -79,9 +79,20 @@ Juan Soto comienza a trabajar en la instalación de DJANGO para dedicarse al bac
 
 ### 25-4:
 Tercera Reunión y Cuarta; ambas realizadas por Google Meet, se detalla contenido en el primer apartado más arriba.
+Se registro algunos inconvenientes en la clonación del proyecto en el equipo de Romina, quien luego pudo dar con la solución.
 Se eliminó la carpeta "old" que contenía información del proyecto anterior, y en su lugar, se especificó link de repositorio en el readme y wiki del repositorio para su eventual consulta, con el fin de mantener limpio nuestra área de trabajo y evitar exceso de información sin utilizar.
 Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio completando la Wiki (Juan) y otra parte trabajando en la finalización del IEEE (Romina, Facundo, Claudio)
 
+***
+
 ### 26-4:
+**SPRINT REVIEW:**
 Finalización de documentación y del Sprint 0.
+
+***
+**RETROSPRECTIVA:**
+Somos un grupo que comenzamos a conocernos desde el primer día del Sprint, no habíamos trabajado nunca juntos pero en su mayoría está conformado con programadores con experiencia en proyectos anteriores del ISPC. La comunicación en ésta primera etapa fué fluída en al menos un 90%, sólo el integrante Fernando Ramos, no respondió a los mensajes de avisos ni aceptó la invitación de colaboración en el repositorio, habiendo tenido su última comunicación el día 16-4, y no responder nuestros avisos o correos. No tenemos idea de si continúa enfermo, o tuvo alguna otra dificultad personal, o bien si decidió no continuar con el avance del proyecto.
+Por otro lado, se encontró buena predisposición en el resto de los integrantes durante el trabajo, concurrencia a reuniones y resolución de problemas al momento del desarrollo del proyecto, y flexibilidad para trabajar en partes del repositorio y documentación.
+Desde el principio se acordó, que más allá de que cada integrante se especialice en un stack a lo largo del proyecto, tendríamos todos una chance también de participar en otra área de trabajo, para así conocer y tener práctica en las áreas que podría mejorar, teniendo así un equipo que tenga nociones de todos los apectos del proyecto (backend-frontend y documentación).
+
 
