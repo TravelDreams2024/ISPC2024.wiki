@@ -4,6 +4,6 @@
 
 ## Equipo de trabajo con roles asignados :
 * Scrum Master: Juan Gabriel Soto Valenzuela
-* Development Team: > * Elias Oro
-                      * Natalia González
-                      * Navarrete, Romina Gabriela 
+* Development Team:  *  Elias Oro
+                     *  Natalia González
+                     *  Navarrete, Romina Gabriela 
