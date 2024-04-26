@@ -1,7 +1,7 @@
 ## Reuniones de trabajo:
-_En éste apartado se detallarán las reuniones realizadas mediante Google MEETS, con los temas tratados y sus respectivos asistentes:_
+_En éste apartado se detallarán las reuniones realizadas mediante Google MEET, con los temas tratados y sus respectivos asistentes:_
 
-* _13/4 Reunión Inicial: _ 
+### 13/4 Reunión Inicial: 
 **Detalles:** Se trató como tema principal elección del proyecto a seguir, Requerimientos del mismo, Roles asignados (Scrum Master / Development Team)
 
 _Participantes: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G._
