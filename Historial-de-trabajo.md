@@ -24,7 +24,7 @@ _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
 ***
 
 ## Historial de días:
-
+**SPRINT PLANING:**
 ### 9-4: 
 Inicio de grupo de trabajo; se armó grupo de WhatsApp y presentaron los primeros integrantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete, Natalia Gonzalez, Elias Oro, Juan G.Soto Valenzuela. Se expusieron posibles ideas de proyectos a seguir y breve introducción de cada uno de los integrantes del proyecto. Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto. Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github) ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
 
@@ -37,19 +37,47 @@ Se incorpora al grupo de trabajo Fernando Ramos, se debatió un poco sobre tecno
 ### 12-4: 
 Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones y modificaciones podrían realizarse. Luego de aclarar dudas tras participar de la clase de proyecto integrador, comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar.
 
-### 13-4: Reunión Inicial realizada por google Meet, se detalla contenido en el primer apartado más arriba.
+### 13-4: 
+Reunión Inicial realizada por google Meet, se detalla contenido en el primer apartado más arriba.
 
-### 14-4:
+### 14-4: 
+Creación del repositorio de trabajo, se enviaron las invitaciones de colaboradores a los miembros del equipo y subió entrega de planilla de nombre de equipo y presentación de integrantes a las autoridades el ISPC. El nombre del equipo seleccionado fué "Easy Travel 2024". Romina Navarrete presentó al equipo algunas de las ideas de mejoras de maquetación del front del proyecto en base a lo que necesita el proyecto.
 
-### 15-4:
+### 15-4: 
+Se presentaron algunas dificultades en la utilización de Github en algunos integrantes, pero fueron resueltos. Se sigue revisando documentación y material externo para afrontar el proyecto.
+
 ### 16-4:
+Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde. Se editó formulario de equipo agregando a los nuevos integrantes. Uno de los miembros del equipo, Fernando Ariel Ortiz, estaba con dengue. Aclaración de dudas en clase de Proyecto Integrador. Puesta en común sobre qué versiones de programas utilizar para evitar conflictos entre todos.
+
 ### 17-4:
-### 18-4:
-### 19-4:
-### 20-4:20/4 Segunda Reunión realizada por Google Meet, se detalla contenido en el primer apartado más arriba.
+Vista previa de designación de roles de trabajo en el proyecto: FrontEnd/Backend/Documentación.
+
+### 18-4: 
+Repaso de qué temas incluyen los stacks de FrontEnd, Backend para trabajar. Se estudió documentación externa de Angular17. Debate sobre algunas funciones secundarias de la aplicación que decidimos quitar (publicidad) para centrarnos en el funcionamiento concreto de loguearse, comprar productos (vuelos/paquetes de viaje) y actualizar-agregar-eliminar stock de productos. Se comienza a organizar la 2da reunion de Meet.
+
+### 19-4: 
+Aclaración de dudas generales en clase de Proyecto Integrador. Comenzamos a reafirmar versiones de programas a utilizar: NodeJS V20, Django V4.2, Angular 17, Python V3.12. También vimos la posibilidad de trabajar con entornos virtuales en Django para manejar más de una versión.
+
+### 20-4:
+Segunda Reunión realizada por Google Meet, se detalla contenido en el primer apartado más arriba.
+
 ### 21-4:
-### 22-4:
+Descanso, Romina y Claudio comenzaron a realizar pruebas de diferentes logos que podrían identificar a nuestra aplicación, se propone por mayoría del equipo el cambio de nombre del proyecto. "Travel Dreams".
+
+### 22-4: 
+Actualización y envío de formulario de equipo al ISPC presentando el nuevo nombre del proyecto "Travel Dreams". Emmanuel comenzó a trabajar en la creación de las Milestones del repositorio, y Kanban. Las historias de usuario que se plantaron en el excel del drive de trabajo, fueron creadas por Emanuel y Juan, asignandolás a todo el equipo para su posterior detalle. Romina comentó que debíamos reacomodar el contenido del repositorio (estaban muchas carpetas y archivos del proyecto anterior, sueltos en la rama main) Teniendo que estar sólo las carpetas siguientes : Backend-FrontEnd-Documentación. Juan G. Soto, dió aviso a Fernando Ramos, que su invitación a colaborar en el repositorio, aún figuraba pendiente (sin aceptar) por parte de él. Se envió mensaje directo y reenvió por las dudas nueva invitación ante la duda de que no lo haya recibido correctamente. Se ordenó el repositorio tal como lo había mencionado Romina, con una carpeta adicional llamada "old" que contenía todo lo trabajado anteriormente por el proyecto anterior.
+
 ### 23-4:
+Se siguen completando los detalles de las Issues como historias de usuario y asignando a cada miembro del equipo. Se volvió a consultar de forma directa al integrante Fernando Ramos si recibió correctamente la invitación para colaborar en el repositorio, sin obtener ninguna respuesta.
+
 ### 24-4:
-### 25-4: Tercera Reunión y Cuarta; ambas realizadas por Google Meet, se detalla contenido en el primer apartado más arriba.
+Juan Soto comienza a trabajar en la instalación de DJANGO para dedicarse al back. Romina comienza a trabajar sobre el readme del repositorio. Claudio comenzó a trabajar en la Edición del IEEE junto a Elías. Hay comunicación constante y fluída en el chat de WhatsApp, con al menos el 80% del grupo. Claudio detectó algunos problemas con el formulario de documentación al momento de cargarlo/descargarlo al repositorio y el drive, no respeta el formato del diseño, además que desaparecen las imágenes.
+
+### 25-4:
+Tercera Reunión y Cuarta; ambas realizadas por Google Meet, se detalla contenido en el primer apartado más arriba.
+Se eliminó la carpeta "old" que contenía información del proyecto anterior, y en su lugar, se especificó link de repositorio en el readme y wiki del repositorio para su eventual consulta, con el fin de mantener limpio nuestra área de trabajo y evitar exceso de información sin utilizar.
+Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio completando la Wiki (Juan) y otra parte trabajando en la finalización del IEEE (Romina, Facundo, Claudio)
+
 ### 26-4:
+Finalización de documentación y del Sprint 0.
+
