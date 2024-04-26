@@ -18,34 +18,4 @@ Ramos, Fernando
 
 ## Sprint 0 (Planning Meeting)
 
-### Encuentro 13/04
 
-* Presentación del equipo.
-* Presentación del proyecto anterior como referencia.
-* Consideración y discusión sobre el cambio de diseño y la mejora de la accesibilidad del proyecto.
-* Debate sobre las herramientas que se utilizarán en esta primera etapa.
-
-Presentes:  
-Valenzuela, Juan Gabriel Soto  
-Fernandez, Claudio Ranses  
-Navarrete, Romina Gabriela  
-Oro, Elias  
-González, Natalia  
-Cascallares, Facundo  
-
-
-### Encuentro 20/04
-
-* Presentación de posible maqueta.
-* Debate sobre la estética, nombre, logo y colores para mejorar la accesibilidad.
-* Definimos los aspectos más relevantes del protecto web.
-* Definimos el entorno de trabajo.
-
-Presentes:  
-Valenzuela, Juan Gabriel Soto  
-Fernandez, Claudio Ranses  
-Navarrete, Romina Gabriela
-Oro, Elias  
-González, Natalia  
-Cascallares, Facundo  
-Cantarino, Emmanuel  
