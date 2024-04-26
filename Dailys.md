@@ -87,6 +87,7 @@ Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio c
 ***
 
 ### 26-4:
+Finalización de Wiki y Documentación IEEE 830.
 **SPRINT REVIEW:**
 Finalización de documentación y del Sprint 0.
 
