@@ -21,17 +21,17 @@ _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete, Soto V
 _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
 
 ## Historial de días:
-### 13-4:
+### 13-4: Reunión Inicial realizada por google Meet.
 ### 14-4:
 ### 15-4:
 ### 16-4:
 ### 17-4:
 ### 18-4:
 ### 19-4:
-### 20-4:
+### 20-4:20/4 Segunda Reunión realizada por Google Meet.
 ### 21-4:
 ### 22-4:
 ### 23-4:
 ### 24-4:
-### 25-4:
+### 25-4: Tercera Reunión y Cuarta; ambas realizadas por Google Meet.
 ### 26-4:
