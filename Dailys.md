@@ -21,6 +21,10 @@ _Participantes: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romi
 **Detalles:** Puesta en punto y finalización de detalles de la documentación IEEE 830.
 _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
 
+### 27/4 Quinta Reunión:
+**Detalles:** Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto. Se realizó un Review y Retrospective para hacer un balance grupal sobre el Sprint transcurrido.
+_Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
+
 ***
 
 ## Historial de días:
@@ -87,15 +91,27 @@ Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio c
 ***
 
 ### 26-4:
-Finalización de Wiki y Documentación IEEE 830.
+Ajustes de detalles de la Wiki y Documentación IEEE 830.
+
+
 **SPRINT REVIEW:**
+### 27-4:
+Quinta Reunión realizada por Google Meet, se detalla contenido en el primer apartado más arriba.
+
+
+### 28-4:
 Finalización de documentación y del Sprint 0.
 
 ***
 **RETROSPRECTIVA:**
 
-Somos un grupo que comenzamos a conocernos desde el primer día del Sprint, no habíamos trabajado nunca juntos pero en su mayoría está conformado con programadores con experiencia en proyectos anteriores del ISPC. La comunicación en ésta primera etapa fué fluída en al menos un 90%, sólo el integrante Fernando Ramos, no respondió a los mensajes de avisos ni aceptó la invitación de colaboración en el repositorio, habiendo tenido su última comunicación el día 16-4, y no responder nuestros avisos o correos. No tenemos idea de si continúa enfermo, o tuvo alguna otra dificultad personal, o bien si decidió no continuar con el avance del proyecto.
+Somos un grupo que comenzamos a conocernos desde el primer día del Sprint, no habíamos trabajado nunca juntos, pero en su mayoría está conformado con programadores con experiencia en proyectos anteriores del ISPC. 
+La comunicación en ésta primera etapa fué fluída en al menos un 90%, sólo el integrante Fernando Ramos, no respondió a los mensajes de avisos ni aceptó la invitación de colaboración en el repositorio, habiendo tenido su última comunicación el día 16-4, y no responder nuestros avisos o correos. No tenemos idea de si continúa enfermo, o tuvo alguna otra dificultad personal, o bien si decidió no continuar con el avance del proyecto.
+
 Por otro lado, se encontró buena predisposición en el resto de los integrantes durante el trabajo, concurrencia a reuniones, resolución de problemas al momento del desarrollo del proyecto, y flexibilidad para trabajar en partes del repositorio y documentación.
-Desde el principio se acordó, que más allá de que cada integrante se especialice en un stack a lo largo del proyecto, tendríamos todos una chance también de participar en otra área de trabajo, para así conocer y tener práctica en las áreas que podríamos mejorar, teniendo así un equipo que tenga conocimiento y manejo de todos los apectos del proyecto (backend-frontend y documentación).
+
+Como punto desafiante, la gran mayoría del equipo coincidió en tener dificultades al recordar algunos puntos técnicos o prácticos de las consignas a seguir durante el sprint, pero, la constante comunicación y predisposición del equipo, permitió poder avanzar para superar éstos detalles.
+
+En cuanto enfoque general, desde el principio del proyecto se acordó, que más allá de que cada integrante se especialice en un stack a lo largo del proyecto, tendríamos todos una chance también de participar en otra área de trabajo, para así conocer y tener práctica en las áreas que podríamos mejorar, teniendo así un equipo que tenga conocimiento y manejo de todos los aspectos del proyecto (backend-frontend y documentación).
 
 
