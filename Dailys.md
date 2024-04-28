@@ -94,10 +94,14 @@ Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio c
 Ajustes de detalles de la Wiki y Documentación IEEE 830.
 
 
+***
+
 **SPRINT REVIEW:**
 ### 27-4:
 Quinta Reunión realizada por Google Meet, se detalla contenido en el primer apartado más arriba.
 
+
+***
 
 ### 28-4:
 Finalización de documentación y del Sprint 0.
