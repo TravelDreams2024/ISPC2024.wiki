@@ -117,5 +117,46 @@ Por otro lado, se encontró buena predisposición en el resto de los integrantes
 Como punto desafiante, la gran mayoría del equipo coincidió en tener dificultades al recordar algunos puntos técnicos o prácticos de las consignas a seguir durante el sprint, pero, la constante comunicación y predisposición del equipo, permitió poder avanzar para superar éstos detalles.
 
 En cuanto enfoque general, desde el principio del proyecto se acordó, que más allá de que cada integrante se especialice en un stack a lo largo del proyecto, tendríamos todos una chance también de participar en otra área de trabajo, para así conocer y tener práctica en las áreas que podríamos mejorar, teniendo así un equipo que tenga conocimiento y manejo de todos los aspectos del proyecto (backend-frontend y documentación).
+***
 
+**SPRINT PLANING:**
+### 1-5 Reunión de equipo
+
+### 2-5 
+
+### 3-5
+
+### 4-5
+
+### 5-5 
+
+### 6-5
+
+### 7-5
+
+### 8-5
+
+### 9-5  
+
+### 10-5 Revisión de trabajo backend / FrontEnd :
+Reunión para la revisión de la parte de back del proyecto. Se revisaron tablas, información y configuración de exportación de configuración en archivo requeriments.txt
+Se detectaron algunos problemas al momento del pasaje del script sql a django, como cambio de nombre de algunas tablas (se reemplazó automáticamente la última letra en 3 tablas, por ejemplo "LOCALIDADES" por "LOCALIDADS") se seguirá revisando el código para corroborar la causa.
+Por parte del Front; se trabajó en el componente de banner, corrección de Routes y CSS de las cards de productos.
+Participantes: Romina Navarrete, Claudio Fernandez, Facundo Cascallares, Soto Valenzuela Juan G._
+
+### 11-5 Reunión general del equipo:
+Por haber un problema general en el que el repositorio eliminaba algunos archivos (footer anteriormente), configuración de routes o script/styles de angular posteriormente, se realizó una reunión para chequear y hacer puesta en común la información y forma de trabajo de cada uno del equipo.
+Luego se trabajó con la página 404 not found del proyecto.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
+
+### 12-5 Reunión general de equipo:
+Se vieron errores comunes de trabajo, tanto en Angular como en Django. Se resolvieron problemas de ejecución de servidor de angular 
+en los equipos de Elias, Maximiliano y Claudio. Se trabajó página de Nosotros y Profesional para corroborar que el proyecto compilara sin errores al momento de actualizar el proyecto.
+Por otra parte, en el back se continúa trabajando y revisando en errores al momento de agregar algunas validaciones en las entidades.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
+
+
+### 13-5 cierre de sprint:
+Últimos detalles a definir, entre documentación, retoques en partes estéticas como contraste entre imágenes y color de letra en el
+banner del front. Se realiza última revisión de backend antes de subir al repositorio
 
