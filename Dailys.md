@@ -158,5 +158,5 @@ Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez
 
 ### 13-5 cierre de sprint:
 Últimos detalles a definir, entre documentación, retoques en partes estéticas como contraste entre imágenes y color de letra en el
-banner del front. Se realiza última revisión de backend antes de subir al repositorio
+banner del front. Se realiza última revisión de backend antes de subir al repositorio.
 
