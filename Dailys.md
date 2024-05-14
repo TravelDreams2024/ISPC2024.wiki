@@ -137,14 +137,20 @@ Resolvimos un problema de sincronización del repositorio de Emma. Además, divi
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
 ### 6-5 Lunes - reunión de equipo front - reunion de equipo back problemas con algunos merges
-
+Tuvimos reuniones separadas para los equipos front-end y back-end. Discutimos y resolvimos algunos problemas que surgieron con los merges.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
 ### 7-5 martes - revision de issues- cards de productos
+Revisamos y actualizamos los issues en nuestro tablero de proyecto. También trabajamos en las cards de productos para nuestro sitio web.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 8-5 miércoles - banner principal, destinos, quienes somos
+### 8-5 Banner principal, destinos, quienes somos
+Trabajamos en tres secciones principales de nuestro sitio web: el banner principal, la sección de destinos y la página “Quiénes somos”.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 9-5 jueves - problemas pull Claudio, angular con maxi emma,  problema con routes q no guarda
+### 9-5 Problemas pull Claudio, angular con maxi emma,  problema con routes q no guarda
+Claudio tuvo algunos problemas con su pull request, que logramos resolver. Maxi y Emma trabajaron en algunos aspectos de Angular. También nos encontramos con un problema con las routes que no se guardaban correctamente, que estamos en proceso de solucionar.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
 ### 10-5 Revisión de trabajo backend / FrontEnd :
 Reunión para la revisión de la parte de back del proyecto. Se revisaron tablas, información y configuración de exportación de configuración en archivo requeriments.txt
