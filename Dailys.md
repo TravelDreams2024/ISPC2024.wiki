@@ -124,23 +124,24 @@ En cuanto enfoque general, desde el principio del proyecto se acordó, que más 
 Discutimos el plan general del sprint y establecimos los objetivos para la semana.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 2-5 jueves consultas sobre el proyecto
+### 2-5 consultas sobre el proyecto;
 Aclaramos dudas sobre Angular y el proyecto
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 3-5 viernes comienzo sprint1 - revisión de otras páginas de turismo x Romi
+### 3-5 Comienzo sprint1 - revisión de otras páginas de turismo x Romi:
 Revisamos otras páginas de turismo para obtener ideas y mejores prácticas
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 4-5 Sabado reunion - problema de emma con sincronización repo, división de tareas de secciones front
+### 4-5 Sabado reunion:
+Problema de emma con sincronización repo, división de tareas de secciones front
 Resolvimos un problema de sincronización del repositorio de Emma. Además, dividimos las tareas para las secciones del front entre los miembros del equipo.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 6-5 Lunes - reunión de equipo front - reunion de equipo back problemas con algunos merges
+### 6-5 Runión de equipo front - reunion de equipo back problemas con algunos merges:
 Tuvimos reuniones separadas para los equipos front-end y back-end. Discutimos y resolvimos algunos problemas que surgieron con los merges.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 7-5 martes - revision de issues- cards de productos
+### 7-5 Revision de issues- cards de productos
 Revisamos y actualizamos los issues en nuestro tablero de proyecto. También trabajamos en las cards de productos para nuestro sitio web.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
