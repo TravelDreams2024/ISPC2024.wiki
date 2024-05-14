@@ -120,23 +120,31 @@ En cuanto enfoque general, desde el principio del proyecto se acordó, que más 
 ***
 
 **SPRINT PLANING:**
-### 1-5 Reunión de equipo
+### 1-5 Reunión de equipo:
+Discutimos el plan general del sprint y establecimos los objetivos para la semana.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 2-5 
+### 2-5 jueves consultas sobre el proyecto
+Aclaramos dudas sobre Angular y el proyecto
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 3-5
+### 3-5 viernes comienzo sprint1 - revisión de otras páginas de turismo x Romi
+Revisamos otras páginas de turismo para obtener ideas y mejores prácticas
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 4-5
+### 4-5 Sabado reunion - problema de emma con sincronización repo, división de tareas de secciones front
+Resolvimos un problema de sincronización del repositorio de Emma. Además, dividimos las tareas para las secciones del front entre los miembros del equipo.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 5-5 
+### 6-5 Lunes - reunión de equipo front - reunion de equipo back problemas con algunos merges
 
-### 6-5
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 7-5
+### 7-5 martes - revision de issues- cards de productos
 
-### 8-5
+### 8-5 miércoles - banner principal, destinos, quienes somos
 
-### 9-5  
+### 9-5 jueves - problemas pull Claudio, angular con maxi emma,  problema con routes q no guarda
 
 ### 10-5 Revisión de trabajo backend / FrontEnd :
 Reunión para la revisión de la parte de back del proyecto. Se revisaron tablas, información y configuración de exportación de configuración en archivo requeriments.txt
@@ -159,4 +167,12 @@ Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez
 ### 13-5 cierre de sprint:
 Últimos detalles a definir, entre documentación, retoques en partes estéticas como contraste entre imágenes y color de letra en el
 banner del front. Se realiza última revisión de backend antes de subir al repositorio.
+
+***
+**RETROSPRECTIVA:**
+En ésta etapa de trabajo se pudo notar la fluidez y versatilidad del trabajo en equipo entre cada uno de los integrantes.
+Tanto en la parte de front como back se hicieron reuniones específicas para ver problemas comunes y dar con la solución entre todos para poder avanzar con el proyecto.
+Como detalle influyente para mejorar, el principal desafío de presentó en un problema que tuvimos donde desaparecían archivos de configuraciónes del proyecto, tomando como medida la coordinación más precisa de pull y push al repositorio de cada uno de los integrantes.
+
+***
 
