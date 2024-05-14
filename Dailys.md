@@ -137,7 +137,7 @@ Problema de emma con sincronización repo, división de tareas de secciones fron
 Resolvimos un problema de sincronización del repositorio de Emma. Además, dividimos las tareas para las secciones del front entre los miembros del equipo.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 6-5 Runión de equipo front - reunion de equipo back problemas con algunos merges:
+### 6-5 Reunión de equipo front - reunion de equipo back problemas con algunos merges:
 Tuvimos reuniones separadas para los equipos front-end y back-end. Discutimos y resolvimos algunos problemas que surgieron con los merges.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
