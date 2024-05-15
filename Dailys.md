@@ -60,28 +60,28 @@ Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde.
 * ### 17-4:
 Vista previa de designación de roles de trabajo en el proyecto: FrontEnd/Backend/Documentación.
 
-### 18-4: 
+* ### 18-4: 
 Repaso de qué temas incluyen los stacks de FrontEnd, Backend para trabajar. Se estudió documentación externa de Angular17. Debate sobre algunas funciones secundarias de la aplicación que decidimos quitar (publicidad) para centrarnos en el funcionamiento concreto de loguearse, comprar productos (vuelos/paquetes de viaje) y actualizar-agregar-eliminar stock de productos. Se comienza a organizar la 2da reunion de Meet.
 
-### 19-4: 
+* ### 19-4: 
 Aclaración de dudas generales en clase de Proyecto Integrador. Comenzamos a reafirmar versiones de programas a utilizar: NodeJS V20, Django V4.2, Angular 17, Python V3.12. También vimos la posibilidad de trabajar con entornos virtuales en Django para manejar más de una versión.
 
-### 20-4:
+* ### 20-4:
 Segunda Reunión realizada por Google Meet, se detalla contenido en el primer apartado más arriba.
 
-### 21-4:
+* ### 21-4:
 Descanso, Romina y Claudio comenzaron a realizar pruebas de diferentes logos que podrían identificar a nuestra aplicación, se propone por mayoría del equipo el cambio de nombre del proyecto. "Travel Dreams".
 
-### 22-4: 
+* ### 22-4: 
 Actualización y envío de formulario de equipo al ISPC presentando el nuevo nombre del proyecto "Travel Dreams". Emmanuel comenzó a trabajar en la creación de las Milestones del repositorio, y Kanban. Las historias de usuario que se plantaron en el excel del drive de trabajo, fueron creadas por Emanuel y Juan, asignandolás a todo el equipo para su posterior detalle. Romina comentó que debíamos reacomodar el contenido del repositorio (estaban muchas carpetas y archivos del proyecto anterior, sueltos en la rama main) Teniendo que estar sólo las carpetas siguientes : Backend-FrontEnd-Documentación. Juan G. Soto, dió aviso a Fernando Ramos, que su invitación a colaborar en el repositorio, aún figuraba pendiente (sin aceptar) por parte de él. Se envió mensaje directo y reenvió por las dudas nueva invitación ante la duda de que no lo haya recibido correctamente. Se ordenó el repositorio tal como lo había mencionado Romina, con una carpeta adicional llamada "old" que contenía todo lo trabajado anteriormente por el proyecto anterior.
 
-### 23-4:
+* ### 23-4:
 Se siguen completando los detalles de las Issues como historias de usuario y asignando a cada miembro del equipo. Se volvió a consultar de forma directa al integrante Fernando Ramos si recibió correctamente la invitación para colaborar en el repositorio, sin obtener ninguna respuesta.
 
-### 24-4:
+* ### 24-4:
 Juan Soto comienza a trabajar en la instalación de DJANGO para dedicarse al back. Romina comienza a trabajar sobre el readme del repositorio. Claudio comenzó a trabajar en la Edición del IEEE junto a Elías. Hay comunicación constante y fluída en el chat de WhatsApp, con al menos el 80% del grupo. Claudio detectó algunos problemas con el formulario de documentación al momento de cargarlo/descargarlo al repositorio y el drive, no respeta el formato del diseño, además que desaparecen las imágenes.
 
-### 25-4:
+* ### 25-4:
 Tercera Reunión y Cuarta; ambas realizadas por Google Meet, se detalla contenido en el primer apartado más arriba.
 Se registro algunos inconvenientes en la clonación del proyecto en el equipo de Romina, quien luego pudo dar con la solución.
 Se eliminó la carpeta "old" que contenía información del proyecto anterior, y en su lugar, se especificó link de repositorio en el readme y wiki del repositorio para su eventual consulta, con el fin de mantener limpio nuestra área de trabajo y evitar exceso de información sin utilizar.
@@ -90,7 +90,7 @@ Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio c
 
 ***
 
-### 26-4:
+* ### 26-4:
 Ajustes de detalles de la Wiki y Documentación IEEE 830.
 
 
