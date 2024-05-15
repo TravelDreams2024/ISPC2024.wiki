@@ -6,7 +6,7 @@ _En éste apartado se detallarán las reuniones realizadas mediante Google MEET,
 
 _Participantes: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G._
 
-*### 20/4 Segunda Reunión:
+* ### 20/4 Segunda Reunión:
 **Detalles:** Se realizó distribución de tareas según las consignas dadas en el Sprint0. Se comenzaron a dar forma a las historias de usuario según los requerimientos del cliente en la app. Además, se comenzaron a definir con qué Stack trabajará cada integrante durante el proyecto, quedando conformado de la siguiente manera: FrontEnd : Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez.  Backend: Facundo Cascallares, Juan G. Soto Valenzuela.
 Presentación de posible maqueta. Debate sobre la estética, nombre, logo y colores para mejorar la accesibilidad, se definieron los aspectos más relevantes de la aplicación web. Definimos entorno de trabajo.
 
