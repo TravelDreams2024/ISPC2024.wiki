@@ -145,33 +145,33 @@ Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez
 Revisamos y actualizamos los issues en nuestro tablero de proyecto. También trabajamos en las cards de productos para nuestro sitio web.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 8-5 Banner principal, destinos, quienes somos
+* ### 8-5 Banner principal, destinos, quienes somos
 Trabajamos en tres secciones principales de nuestro sitio web: el banner principal, la sección de destinos y la página “Quiénes somos”.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 9-5 Problemas pull Claudio, angular con maxi emma,  problema con routes q no guarda
+* ### 9-5 Problemas pull Claudio, angular con maxi emma,  problema con routes q no guarda
 Claudio tuvo algunos problemas con su pull request, que logramos resolver. Maxi y Emma trabajaron en algunos aspectos de Angular. También nos encontramos con un problema con las routes que no se guardaban correctamente, que estamos en proceso de solucionar.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 10-5 Revisión de trabajo backend / FrontEnd :
+* ### 10-5 Revisión de trabajo backend / FrontEnd :
 Reunión para la revisión de la parte de back del proyecto. Se revisaron tablas, información y configuración de exportación de configuración en archivo requeriments.txt
 Se detectaron algunos problemas al momento del pasaje del script sql a django, como cambio de nombre de algunas tablas (se reemplazó automáticamente la última letra en 3 tablas, por ejemplo "LOCALIDADES" por "LOCALIDADS") se seguirá revisando el código para corroborar la causa.
 Por parte del Front; se trabajó en el componente de banner, corrección de Routes y CSS de las cards de productos.
 Participantes: Romina Navarrete, Claudio Fernandez, Facundo Cascallares, Soto Valenzuela Juan G._
 
-### 11-5 Reunión general del equipo:
+* ### 11-5 Reunión general del equipo:
 Por haber un problema general en el que el repositorio eliminaba algunos archivos (footer anteriormente), configuración de routes o script/styles de angular posteriormente, se realizó una reunión para chequear y hacer puesta en común la información y forma de trabajo de cada uno del equipo.
 Luego se trabajó con la página 404 not found del proyecto.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-### 12-5 Reunión general de equipo:
+* ### 12-5 Reunión general de equipo:
 Se vieron errores comunes de trabajo, tanto en Angular como en Django. Se resolvieron problemas de ejecución de servidor de angular 
 en los equipos de Elias, Maximiliano y Claudio. Se trabajó página de Nosotros y Profesional para corroborar que el proyecto compilara sin errores al momento de actualizar el proyecto.
 Por otra parte, en el back se continúa trabajando y revisando en errores al momento de agregar algunas validaciones en las entidades.
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
 
-### 13-5 cierre de sprint:
+* ### 13-5 cierre de sprint:
 Últimos detalles a definir, entre documentación, retoques en partes estéticas como contraste entre imágenes y color de letra en el
 banner del front. Se realiza última revisión de backend antes de subir al repositorio.
 
