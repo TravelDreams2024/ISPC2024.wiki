@@ -7,16 +7,16 @@ Ofrecer una App. Web, donde se encuentren paquetes de viajes, con una galería d
 ***
 ![banner](https://github.com/ccrrff2014/PruebasTravel/blob/1dd38318d3e7dade2ff29665402ce1c9488d37dd/NO%20BORRAR/Wiki%20Barra02.png)
 
-* Cantarino, Emmanuel  
-* Cascallares, Facundo  
-* De Elejalde, Franco Agustín Trivini  
-* Fernandez, Claudio Ranses  
-* González, Natalia  
-* Navarrete, Romina Gabriela  
-* Oro,  Yamil Elias  
-* Ortiz, Fernando Ariel  
-* Ramos, Fernando  
-* Soto Valenzuela, Juan Gabriel 
+* Cantarino, Emmanuel.  
+* Cascallares, Facundo.  
+* De Elejalde, Franco Agustín Trivini.  
+* Fernandez, Claudio Ranses 
+* González, Natalia.  
+* Navarrete, Romina Gabriela.  
+* Oro,  Yamil Elias.  
+* Ortiz, Fernando Ariel.  
+* Ramos, Fernando.  
+* Soto Valenzuela, Juan Gabriel. 
 
 ![banner](https://github.com/ccrrff2014/PruebasTravel/blob/c05475629ae1f09bb42edd0cfd9ec40ee6230f7a/NO%20BORRAR/Wiki%20Barra03%20-%20Repo.png)
 [ISPC - TravelDreams -](https://github.com/TravelDreams2024/ISPC2024/)
