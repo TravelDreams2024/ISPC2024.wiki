@@ -13,7 +13,7 @@ Ofrecer una App. Web, donde se encuentren paquetes de viajes, con una galería d
 * Fernandez, Claudio Ranses  
 * González, Natalia  
 * Navarrete, Romina Gabriela  
-* Oro, Elias  
+* Oro,  Yamil Elias  
 * Ortiz, Fernando Ariel  
 * Ramos, Fernando  
 * Soto Valenzuela, Juan Gabriel 
