@@ -12,16 +12,16 @@ Presentación de posible maqueta. Debate sobre la estética, nombre, logo y colo
 
 _Participantes: Elías Oro, Emmanuel Cantarino, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G._
 
-### 25/4 Tercera Reunión:
+* ### 25/4 Tercera Reunión:
 **Detalles:** Definición de últimos detalles faltantes en el repositorio/documentación y tareas pendientes. Se procedió a limpiar el repositorio con toda la información del proyecto anterior, dejando detallado en el readme y wiki el enlace del contenido del mismo, para así mantener el orden y practicidad de nuestro trabajo. Se puso en común de qué forma abordar la nueva documentación, detallando los requerimientos y nuevo equipo de desarrolladores lo llevarán adelante.
 
 _Participantes: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G._
 
-### 25/4 Cuarta Reunión:
+* ### 25/4 Cuarta Reunión:
 **Detalles:** Puesta en punto y finalización de detalles de la documentación IEEE 830.
 _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
 
-### 27/4 Quinta Reunión:
+* ### 27/4 Quinta Reunión:
 **Detalles:** Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto. Se realizó un Review y Retrospective para hacer un balance grupal sobre el Sprint transcurrido.
 _Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
