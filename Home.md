@@ -9,7 +9,6 @@ Ofrecer una App. Web, donde se encuentren paquetes de viajes, con una galería d
 
 * Cantarino, Emmanuel.  
 * Cascallares, Facundo.  
-* De Elejalde, Franco Agustín Trivini.  
 * Fernandez, Claudio Ranses.
 * González, Natalia.  
 * Navarrete, Romina Gabriela.  
