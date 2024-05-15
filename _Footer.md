@@ -1,7 +1,5 @@
 
 ***
-![footer](https://github.com/ccrrff2014/PruebasTravel/blob/1d55ce90db9199b672532926d1b62d380cb79260/NO%20BORRAR/Wiki%20Barra08%20-%20Footer.png)
+![footer](https://github.com/ccrrff2014/PruebasTravel/blob/8a135c1c714a9f55dbf919124c02ed166b9c426c/NO%20BORRAR/Wiki%20Barra09%20-%20Footer.png)
 
-
-<img src="https://github.com/ccrrff2014/PruebasTravel/blob/1d55ce90db9199b672532926d1b62d380cb79260/NO%20BORRAR/Wiki%20Barra08%20-%20Footer.png" alt="Descripción de la imagen">
 ***
