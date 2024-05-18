@@ -1,27 +1,12 @@
-# Sprint Planning
-##### Frecuencia: Al inicio de cada Sprint.
-##### Momento: Antes de que comience el nuevo Sprint.
-##### Duración: Máximo 8 horas para un Sprint de un mes (proporcionalmente menos para Sprints más cortos).
-##### Temas:
-##### Definir el objetivo del Sprint.
-##### Seleccionar los elementos del Product Backlog que se van a trabajar en el Sprint.
-##### Crear el Sprint Backlog con las tareas necesarias para completar los elementos seleccionados.
+# Sprint Planning (Planificación del Sprint)
 
+Frecuencia (Item #4): Ocurre al comienzo de cada sprint.
 
+Momento de realización: Se lleva a cabo al inicio de cada sprint, antes de que comience el trabajo.
 
+Duración: Puede durar entre 2 y 4 horas, dependiendo del tamaño del sprint y del equipo.
 
-
-
-
-
-
-
-
-## Daily Scrum (Reunión Diaria)
-## Sprint Review 
-## Sprint Retrospective 
-## Sprint Review
-
+Temas tratados: Durante esta reunión, el equipo de Scrum colabora para seleccionar las tareas que se abordarán durante el próximo sprint. Se discuten los objetivos del sprint, se desglosan en tareas específicas y se asignan a los miembros del equipo. El resultado es un plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
 
 
 
