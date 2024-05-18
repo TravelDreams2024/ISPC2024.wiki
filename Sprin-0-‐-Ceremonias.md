@@ -1,7 +1,7 @@
 ***
 
 # _**1. Sprint Planning**_
-**09/04/2024**
+**09/04/2024** (Parte 1)
 
 Se armó grupo de WhatsApp
 
@@ -13,7 +13,7 @@ Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto
 
 Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github) ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
 
-**13/04/2024**
+**13/04/2024** (Parte 2)
 
 Elección del proyecto.
 
@@ -25,7 +25,7 @@ Asignación de Roles (Scrum Master / Development Team).
 
 Debate sobre las herramientas que se utilizarán en ésta primera etapa.
 
-**20/04/2024**
+**20/04/2024** (Parte 3)
 
 Distribución de tareas según las consignas dadas en el Sprint0.
 
