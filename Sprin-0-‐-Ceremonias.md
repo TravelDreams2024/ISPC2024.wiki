@@ -86,7 +86,7 @@ progresar en mi trabajo?
 
 
 *************************************************
-# **_3. Sprint Review (Revisión del Sprint) _**
+# **_3. Sprint Review (Revisión del Sprint)_**
 
 Frecuencia: Ocurre al final de cada sprint.
 
