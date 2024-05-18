@@ -189,103 +189,28 @@ _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
 
 Ajustes de detalles de la Wiki y Documentación IEEE 830.
 
+*************************************************
+
+# **_3. Sprint Review (Revisión del Sprint)_**
+<u> **NOTA</u>:**  Sabemos que durante la ceremonia _Sprint Review_ se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, _entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas_, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
+
+**27/04/2024 **
+Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
+
+_Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._ 
+
+*************************************************
+
+# **_4. Sprint Retrospective (Retrospectiva del Sprint)_**
+
 **27/04/2024 **
 
-Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto. 
+Se reflexionó sobre el sprint que acaba de finalizar.
 
-Se realizó un Review y Retrospective para hacer un balance grupal sobre el Sprint transcurrido.
+Se identificó qué salió bien, qué salió mal y qué se puede mejorar en el próximo sprint.
 
 _Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-*************************************************
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-*************************************************
-# **_3. Sprint Review (Revisión del Sprint)_**
-
-Frecuencia: Ocurre al final de cada sprint.
-
-Momento de realización: Se lleva a cabo al finalizar cada iteración o sprint del proyecto.
-
-Duración: Depende de la longitud del sprint y del tamaño del equipo, generalmente de 1 a 2 horas.
-
-Temas tratados: Durante esta reunión, el equipo de desarrollo presenta el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones.
-*************************************************
-
-
-
-
-
-
-
-*************************************************
-# **_4. Sprint Retrospective (Retrospectiva del Sprint)_**
-
-Frecuencia: Ocurre al final de cada sprint, inmediatamente después de la revisión del sprint.
-
-Momento de realización: Se lleva a cabo inmediatamente después de la revisión del sprint.
-
-Duración: Suele durar alrededor de 1 hora.
-
-Temas tratados: Durante esta reunión, el equipo de Scrum reflexiona sobre el sprint que acaba de finalizar, identifica qué salió bien, qué salió mal y qué se puede mejorar en el próximo sprint. El objetivo es aprender de la experiencia y ajustar el proceso para aumentar la eficiencia y la calidad en el próximo sprint.
 *************************************************
