@@ -1,9 +1,18 @@
-
-
 ***
 
-
 # _**1. Sprint Planning**_
+**09/04/2024**
+
+Se armó grupo de WhatsApp
+
+Presentación de primeros integrantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete, Natalia Gonzalez, Elias Oro, Juan G.Soto Valenzuela.
+
+Se expusieron posibles ideas de proyectos a seguir y breve introducción de cada uno de los integrantes del proyecto. 
+
+Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
+
+Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github) ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
+
 **13/04/2024**
 
 Elección del proyecto.
