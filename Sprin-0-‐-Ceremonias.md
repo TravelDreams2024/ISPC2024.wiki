@@ -34,34 +34,22 @@ Plan detallado para el sprint que se utilizará como guía durante las próximas
 
 ***
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-*************************************************
 # _**2. Daily Scrum (Reunión Diaria)**_
 
-Frecuencia: Ocurre diariamente.
 
-Momento de realización: Generalmente se lleva a cabo al comienzo de cada día laborable, preferiblemente a la misma hora y lugar.
 
-Duración: Suele durar alrededor de 15 minutos.
 
-Temas tratados: Cada miembro del equipo responde a tres preguntas básicas: ¿Qué hice desde la última reunión diaria? ¿Qué voy a hacer hasta la próxima reunión diaria? ¿Qué obstáculos me están impidiendo 
-progresar en mi trabajo?
+
+
+
+
+
+
+
+
+
+
+
 *************************************************
 
 
