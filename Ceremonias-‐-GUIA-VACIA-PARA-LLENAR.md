@@ -6,7 +6,7 @@ Momento de realización: Se lleva a cabo al inicio de cada sprint, antes de que 
 
 Duración: Puede durar entre 2 y 4 horas, dependiendo del tamaño del sprint y del equipo.
 
-Temas
+Temas tratados:
 
 Seleccionar las tareas que se abordarán durante el sprint. 
 
