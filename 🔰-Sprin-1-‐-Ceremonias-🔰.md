@@ -122,7 +122,7 @@ Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez
 
 <u> **NOTA</u>:** Sabemos que durante la ceremonia _Sprint Review_ se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, _entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas_, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
 
-
+**13/05/2024**
 
 Últimos detalles a definir, entre documentación, retoques en partes estéticas como contraste entre imágenes y color de letra en el
 banner del front. 
