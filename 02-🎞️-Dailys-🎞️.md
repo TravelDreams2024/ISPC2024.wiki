@@ -1,3 +1,17 @@
+Daily Scrum (Reunión Diaria)
+
+Frecuencia: Diario.
+Momento: Todos los días laborables del Sprint.
+Duración: Máximo 15 minutos.
+Temas:
+¿Qué hice ayer que ayudó al equipo a alcanzar el objetivo del Sprint?
+¿Qué haré hoy para ayudar al equipo a alcanzar el objetivo del Sprint?
+¿Hay algún impedimento que me esté bloqueando o que esté bloqueando al equipo?
+
+
+
+
+
 ## Reuniones de trabajo:
 _En éste apartado se detallarán las reuniones realizadas mediante Google MEET, con los temas tratados y sus respectivos asistentes:_
 
