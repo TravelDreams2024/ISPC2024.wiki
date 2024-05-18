@@ -1,4 +1,4 @@
-Daily Scrum (Reunión Diaria)
+## Scrum (Reunión Diaria)
 
 Frecuencia: Diario.
 Momento: Todos los días laborables del Sprint.
