@@ -1,5 +1,7 @@
 
+
 ***
+
 
 # _**1. Sprint Planning (Parte 1)**_
 **13/04/2024**
@@ -29,7 +31,8 @@ Presentación de posible maqueta.
 Debate sobre la estética, nombre, logo y colores para mejorar la accesibilidad, se definieron los aspectos más relevantes de la aplicación web. 
 
 Plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
-*************************************************
+
+***
 
 
 
