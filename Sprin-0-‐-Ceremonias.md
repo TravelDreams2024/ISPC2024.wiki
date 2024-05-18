@@ -203,7 +203,7 @@ _Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernande
 
 # **_4. Sprint Retrospective (Retrospectiva del Sprint)_**
 
-**27/04/2024**
+**27/04/2024 **
 
 Se reflexionó sobre el sprint que acaba de finalizar.
 
