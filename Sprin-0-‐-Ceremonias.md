@@ -1,6 +1,6 @@
 ***
 
-# _**1. Sprint Planning**_
+# _**1. Sprint Planning (Planificación del Sprint)**_
 
 <u> **NOTA</u>:**  Sabemos que la _Ceremonia de Sprint Planning_ o _Planificación del Sprint_ generalmente se realiza una o dos veces en condiciones óptimas. Sin embargo, en nuestro caso, se extendió a varias sesiones adicionales debido al extenso debate sobre el proyecto, las presentaciones, y las limitaciones de tiempo disponibles para los integrantes del equipo en cada reunión. 
 
