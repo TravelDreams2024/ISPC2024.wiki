@@ -205,7 +205,7 @@ Ajustes de detalles de la Wiki y Documentación IEEE 830.
 *************************************************
 
 # **_3. Sprint Review (Revisión del Sprint)_**
-<u> **NOTA</u>:**  Sabemos que durante la ceremonia _Sprint Review_ se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, _entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas_, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
+<u> **NOTA</u>:** Sabemos que durante la ceremonia _Sprint Review_ se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, _entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas_, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
 
 **27/04/2024 **
 Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
