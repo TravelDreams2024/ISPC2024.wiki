@@ -10,8 +10,6 @@ Se puso énfasis en la comunicación constante, ya sea a través de las Daylis o
 
 Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-**Fecha (Solo en caso de que hiciéramos mas de 1 Sprint Planing)** 
-
 ***
 
 # _**2. Daily Scrum (Reunión Diaria)**_
