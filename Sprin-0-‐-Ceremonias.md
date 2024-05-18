@@ -1,18 +1,21 @@
 *************************************************
 # _**1. Sprint Planning (Parte 1)**_
+**13/04/2024**
+Elección del proyecto.
+Requerimientos del proyecto.
+Consideración y discusión sobre el cambio de diseño y mejora de la accesibilidad del proyecto.
+Asignación de Roles (Scrum Master / Development Team).
+Debate sobre las herramientas que se utilizarán en ésta primera etapa.
+**20/04/2024**
+Distribución de tareas según las consignas dadas en el Sprint0.
+Se comenzaron a dar forma a las historias de usuario según los requerimientos del cliente en la app.
+Además, se comenzaron a definir con qué Stack trabajará cada integrante durante el proyecto, quedando conformado de la siguiente manera: FrontEnd : Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez.  Backend: Facundo Cascallares, Juan G. Soto Valenzuela.
+Definimos entorno de trabajo.
+Presentación de posible maqueta. 
+Debate sobre la estética, nombre, logo y colores para mejorar la accesibilidad, se definieron los aspectos más relevantes de la aplicación web. 
 
 
-Elección del proyecto
-Requerimientos del proyecto
-Asignación de Roles (Scrum Master / Development Team)
-Plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
-*************************************************
-# _**1. Sprint Planning (Parte 1)**_
 
-
-Elección del proyecto
-Requerimientos del proyecto
-Asignación de Roles (Scrum Master / Development Team)
 Plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
 *************************************************
 
