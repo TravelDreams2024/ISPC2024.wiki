@@ -34,7 +34,7 @@ Cada miembro del equipo responde a tres preguntas básicas:
 
 ¿Qué obstáculos me están impidiendo progresar en mi trabajo?
 
-_**# 3. Sprint Review (Revisión del Sprint)**_
+# 3. Sprint Review (Revisión del Sprint)
 
 Frecuencia: Ocurre al final de cada sprint.
 
@@ -50,7 +50,7 @@ Se discuten los elementos completados.
 
 Se obtiene retroalimentación para futuras iteraciones.
 
-_**# 4. Sprint Retrospective (Retrospectiva del Sprint)**_
+# 4. Sprint Retrospective (Retrospectiva del Sprint)
 
 Frecuencia: Ocurre al final de cada sprint, inmediatamente después de la revisión del sprint.
 
