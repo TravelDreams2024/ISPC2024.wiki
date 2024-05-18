@@ -3,7 +3,7 @@
 ***
 
 
-# _**1. Sprint Planning (Parte 1)**_
+# _**1. Sprint Planning**_
 **13/04/2024**
 
 Elección del proyecto.
