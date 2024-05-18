@@ -72,6 +72,8 @@ Plan detallado para el sprint que se utilizará como guía durante las próximas
 
 # _**2. Daily Scrum (Reunión Diaria)**_
 
+<u> **NOTA</u>:**  Somos conscientes de que la _Ceremonia Daily Scrum_ debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
+
 **14/04/2024**
 
 Creación del repositorio de trabajo.
