@@ -1,15 +1,34 @@
 *************************************************
-# _**1. Sprint Planning (Planificación del Sprint)**_
+# _**1. Sprint Planning (Parte 1)**_
 
-Frecuencia: Ocurre al comienzo de cada sprint.
 
-Momento de realización: Se lleva a cabo al inicio de cada sprint, antes de que comience el trabajo.
+Elección del proyecto
+Requerimientos del proyecto
+Asignación de Roles (Scrum Master / Development Team)
+Plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
+*************************************************
+# _**1. Sprint Planning (Parte 1)**_
 
-Duración: Puede durar entre 2 y 4 horas, dependiendo del tamaño del sprint y del equipo.
 
-Temas tratados: Durante esta reunión, el equipo de Scrum colabora para seleccionar las tareas que se abordarán durante el próximo sprint. Se discuten los objetivos del sprint, se desglosan en tareas específicas y se asignan a los miembros del equipo. El resultado es un plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
+Elección del proyecto
+Requerimientos del proyecto
+Asignación de Roles (Scrum Master / Development Team)
+Plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
 *************************************************
 
+
+
+
+
+
+
+
+
+
+* ### 13/4 Reunión Inicial: 
+**Detalles:** , , Presentación del proyecto anterior como referencia, Consideración y discusión sobre el cambio de diseño y mejora de la accesibilidad del proyecto. Debate sobre las herramientas que se utilizarán en ésta primera etapa.
+
+_Participantes: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G._
 
 
 
