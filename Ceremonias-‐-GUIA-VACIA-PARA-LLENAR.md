@@ -34,7 +34,7 @@ Cada miembro del equipo responde a tres preguntas básicas:
 
 ¿Qué obstáculos me están impidiendo progresar en mi trabajo?
 
-_**# 3. Sprint Review (Revisión del Sprint) **_
+_**# 3. Sprint Review (Revisión del Sprint)**_
 
 Frecuencia: Ocurre al final de cada sprint.
 
