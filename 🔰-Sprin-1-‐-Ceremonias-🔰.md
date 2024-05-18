@@ -30,6 +30,8 @@ Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez
 
 # _**2. Daily Scrum (Reunión Diaria)**_
 
+<u> **NOTA</u>:**  Somos conscientes de que la _Ceremonia Daily Scrum_ debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
+
 **04/05/2024** 
 
 Problema de Emma con sincronización repo, se realizaron meets adicionales hasta resolver el problema.
