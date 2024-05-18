@@ -2,7 +2,7 @@
 
 # _**1. Sprint Planning (Planificación del Sprint)**_
 
-**2024/05/18** 
+**18/05/2024** 
 
 Analizamos los nuevos desafíos del Sprint.
 Plantemos una ruta de trabajo para el Sprint.
