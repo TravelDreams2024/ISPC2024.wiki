@@ -2,233 +2,141 @@
 
 # _**1. Sprint Planning (Planificación del Sprint)**_
 
-<u> **NOTA</u>:**  Sabemos que la _Ceremonia de Sprint Planning_ o _Planificación del Sprint_ generalmente se realiza una o dos veces en condiciones óptimas. Sin embargo, en nuestro caso, se extendió a varias sesiones adicionales debido al extenso debate sobre el proyecto, las presentaciones, y las limitaciones de tiempo disponibles para los integrantes del equipo en cada reunión. 
+**01/05/2024** 
 
-**09/04/2024** (Parte 1)
+Discutimos el plan general del sprint y establecimos los objetivos para la semana.
 
-Se armó grupo de WhatsApp
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-Presentación de primeros integrantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete, Natalia Gonzalez, Elias Oro, Juan G.Soto Valenzuela.
+**02/05/2024** 
 
-Se expusieron posibles ideas de proyectos a seguir y breve introducción de cada uno de los integrantes del proyecto. 
+consultas sobre el proyecto.
 
-Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
+Aclaramos dudas sobre Angular y el proyecto.
 
-Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github) ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-**10/04/2024** (Parte 2)
+**03/05/2024** 
 
-Se puso encuesta en WhatsApp sobre la disponibilidad horaria para realizar la primera reunión Grupal. 
+Comienzo sprint1
 
-Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
+Revisión de otras páginas de turismo x Romi:
 
-La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
+Revisamos otras páginas de turismo para obtener ideas y mejores prácticas
 
-Se incorporó al equipo el desarrollador Ariel Fernando Ortiz.
-
-**11/04/2024** (Parte 3)
-
-Se incorpora al grupo de trabajo Fernando Ramos, avisó que trabaja con horarios rotativos. 
-
-Se debatió un poco sobre tecnologías de trabajo, inteligencia artificial y el papel importante que juega como herramienta de trabajo.
-
-**12/04/2024** (Parte 4)
-
-Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. 
-
-Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones y modificaciones podrían realizarse. 
-
-Luego de aclarar dudas tras participar de la clase de proyecto integrador, comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar.
-
-**13/04/2024** (Parte 5)
-
-Elección del proyecto.
-
-Requerimientos del proyecto.
-
-Consideración y discusión sobre el cambio de diseño y mejora de la accesibilidad del proyecto.
-
-Asignación de Roles (Scrum Master / Development Team).
-
-Debate sobre las herramientas que se utilizarán en ésta primera etapa.
-
-**20/04/2024**  (Parte 6)
-
-Distribución de tareas según las consignas dadas en el Sprint0.
-
-Se comenzaron a dar forma a las historias de usuario según los requerimientos del cliente en la app.
-
-Además, se comenzaron a definir con qué Stack trabajará cada integrante durante el proyecto, quedando conformado de la siguiente manera: FrontEnd : Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez.  Backend: Facundo Cascallares, Juan G. Soto Valenzuela.
-
-Definimos entorno de trabajo.
-
-Presentación de posible maqueta. 
-
-Debate sobre la estética, nombre, logo y colores para mejorar la accesibilidad, se definieron los aspectos más relevantes de la aplicación web. 
-
-Plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
 ***
 
 # _**2. Daily Scrum (Reunión Diaria)**_
 
-<u> **NOTA</u>:**  Somos conscientes de que la _Ceremonia Daily Scrum_ debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
+**04/05/2024** 
 
-**14/04/2024**
+Problema de Emma con sincronización repo, se realizaron meets adicionales hasta resolver el problema.
 
-Creación del repositorio de trabajo.
+Claudio compartio el error y la solucion en el foro de ayuda del ISPC.
 
-Se enviaron las invitaciones de colaboradores a los miembros del equipo.
+División de tareas de secciones front
 
-Se subió entrega de planilla de nombre de equipo y presentación de integrantes a las autoridades el ISPC. 
-El nombre del equipo seleccionado fué "Easy Travel 2024". 
+Resolvimos un problema de sincronización del repositorio de Emma. Además, dividimos las tareas para las secciones del front entre los miembros del equipo.
 
-Romina Navarrete presentó al equipo algunas de las ideas de mejoras de maquetación del front del proyecto en base a lo que necesita el proyecto.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-**15/04/2024**
+**06/05/2024** 
 
-Se presentaron algunas dificultades en la utilización de Github en algunos integrantes, pero fueron resueltos. 
+Reunión de equipo front.
 
-Se sigue revisando documentación y material externo para afrontar el proyecto.
+Reunion de equipo back problemas con algunos merges.
 
-**16/04/2024**
+Tuvimos reuniones separadas para los equipos front-end y back-end. Discutimos y resolvimos algunos problemas que surgieron con los merges.
 
-Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde. 
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-Se editó formulario de equipo agregando a los nuevos integrantes. 
+**07/05/2024** 
 
-Uno de los miembros del equipo, Fernando Ramos, estaba con dengue. 
+Revision de issues- cards de productos.
 
-Aclaración de dudas en clase de Proyecto Integrador. Puesta en común sobre qué versiones de programas utilizar para evitar conflictos entre todos.
+Revisamos y actualizamos los issues en nuestro tablero de proyecto. 
 
-**17/04/2024**
+También trabajamos en las cards de productos para nuestro sitio web.
 
-Vista previa de designación de roles de trabajo en el proyecto: FrontEnd/Backend/Documentación.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-**18/04/2024**
+**08/05/2024** 
 
-Repaso de qué temas incluyen los stacks de FrontEnd, Backend para trabajar. 
+Banner principal, destinos, quienes somos
 
-Se estudió documentación externa de Angular17. 
+Trabajamos en tres secciones principales de nuestro sitio web: el banner principal, la sección de destinos y la página “Quiénes somos”.
 
-Debate sobre algunas funciones secundarias de la aplicación que decidimos quitar (publicidad) para centrarnos en el funcionamiento concreto de loguearse, comprar productos (vuelos/paquetes de viaje) y actualizar-agregar-eliminar stock de productos. 
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-Se comienza a organizar la 2da reunion de Meet.
+**09/05/2024** 
 
-**19/04/2024**
+Problemas pull Claudio, angular con maxi emma,  problema con routes que no guarda.
 
-Aclaración de dudas generales en clase de Proyecto Integrador. 
+Claudio tuvo algunos problemas con su pull request, que logramos resolver. 
 
-Comenzamos a reafirmar versiones de programas a utilizar: NodeJS V20, Django V4.2, Angular 17, Python V3.12. 
+Maxi y Emma trabajaron en algunos aspectos de Angular. También nos encontramos con un problema con las routes que no se guardaban correctamente, que estamos en proceso de solucionar.
 
-También vimos la posibilidad de trabajar con entornos virtuales en Django para manejar más de una versión.
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-**21/04/2024**
+**10/05/2024** 
 
-Descanso, Romina y Claudio comenzaron a realizar pruebas de diferentes logos que podrían identificar a nuestra aplicación, se propone por mayoría del equipo el cambio de nombre del proyecto. "Travel Dreams".
+Revisión de trabajo backend / FrontEnd.
 
-**22/04/2024**
+Reunión para la revisión de la parte de back del proyecto. Se revisaron tablas, información y configuración de exportación de configuración en archivo requeriments.txt
 
-Actualización y envío de formulario de equipo al ISPC presentando el nuevo nombre del proyecto "Travel Dreams". 
+Se detectaron algunos problemas al momento del pasaje del script sql a django, como cambio de nombre de algunas tablas (se reemplazó automáticamente la última letra en 3 tablas, por ejemplo "LOCALIDADES" por "LOCALIDADS") se seguirá revisando el código para corroborar la causa.
 
-Emmanuel comenzó a trabajar en la creación de las Milestones del repositorio, y Kanban. 
+Por parte del Front; se trabajó en el componente de banner, corrección de Routes y CSS de las cards de productos.
 
-Las historias de usuario que se plantaron en el excel del drive de trabajo, fueron creadas por Emanuel y Juan, asignandolás a todo el equipo para su posterior detalle. 
+Participantes: Romina Navarrete, Claudio Fernandez, Facundo Cascallares, Soto Valenzuela Juan G._
 
-Romina comentó que debíamos reacomodar el contenido del repositorio (estaban muchas carpetas y archivos del proyecto anterior, sueltos en la rama main) 
+**11/05/2024** 
 
-Teniendo que estar sólo las carpetas siguientes : Backend-FrontEnd-Documentación. Juan G. Soto, dió aviso a Fernando Ramos, que su invitación a colaborar en el repositorio, aún figuraba pendiente (sin aceptar) por parte de él. 
+Reunión general del equipo.
 
-Se envió mensaje directo y reenvió por las dudas nueva invitación ante la duda de que no lo haya recibido correctamente. 
+Por haber un problema general en el que el repositorio eliminaba algunos archivos (footer anteriormente), configuración de routes o script/styles de angular posteriormente, se realizó una reunión para chequear y hacer puesta en común la información y forma de trabajo de cada uno del equipo.
 
-Se ordenó el repositorio tal como lo había mencionado Romina, con una carpeta adicional llamada "old" que contenía todo lo trabajado anteriormente por el proyecto anterior.
+Luego se trabajó con la página 404 not found del proyecto.
 
-**23/04/2024**
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-Se siguen completando los detalles de las Issues como historias de usuario y asignando a cada miembro del equipo. 
+**12/05/2024** 
 
-Se volvió a consultar de forma directa al integrante Fernando Ramos si recibió correctamente la invitación para colaborar en el repositorio, sin obtener ninguna respuesta.
+Reunión general de equipo
 
-**24/04/2024**
+Se vieron errores comunes de trabajo, tanto en Angular como en Django. 
 
-Juan Soto comienza a trabajar en la instalación de DJANGO para dedicarse al back. 
+Se resolvieron problemas de ejecución de servidor de angular en los equipos de Elias, Maximiliano y Claudio. Se trabajó página de Nosotros y Profesional para corroborar que el proyecto compilara sin errores al momento de actualizar el proyecto.
 
-Romina comienza a trabajar sobre el readme del repositorio. 
+Por otra parte, en el back se continúa trabajando y revisando en errores al momento de agregar algunas validaciones en las entidades.
 
-Claudio comenzó a trabajar en la Edición del IEEE junto a Facundo Cascallares y Elías. 
+Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
-Hay comunicación constante y fluida en el chat de WhatsApp, con al menos el 80% del grupo. 
-
-Claudio detectó algunos problemas con el formulario de documentación al momento de cargarlo/descargarlo al repositorio y el drive, no respeta el formato del diseño, además que desaparecen las imágenes.
-
-**25/04/2024**
-
-Se registro algunos inconvenientes en la clonación del proyecto en el equipo de Romina, quien luego pudo dar con la solución.
-
-Se eliminó la carpeta "old" que contenía información del proyecto anterior, y en su lugar, se especificó link de repositorio en el readme y wiki del repositorio para su eventual consulta, con el fin de mantener limpio nuestra área de trabajo y evitar exceso de información sin utilizar.
-
-Romina dio inicio a la edición de la Wiki, descripción del proyecto y categorías del Kanban. 
-
-Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio completando la Wiki (Juan) y otra parte trabajando en la finalización del IEEE (Romina, Facundo, Claudio)
-
-**25/04/2024** 
-
-Definición de últimos detalles faltantes en el repositorio/documentación y tareas pendientes. Se procedió a limpiar el repositorio con toda la información del proyecto anterior, dejando detallado en el readme y wiki el enlace del contenido del mismo, para así mantener el orden y practicidad de nuestro trabajo. Se puso en común de qué forma abordar la nueva documentación, detallando los requerimientos y nuevo equipo de desarrolladores lo llevarán adelante.
-
-_Participantes: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G._
-
-**25/04/2024** 
-
-Puesta en punto y finalización de detalles de la documentación IEEE 830.
-
-_Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
-
-**26/04/2024**
-
-Ajustes de detalles de la Wiki y Documentación IEEE 830.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-*************************************************
+***
 
 # **_3. Sprint Review (Revisión del Sprint)_**
+
 <u> **NOTA</u>:** Sabemos que durante la ceremonia _Sprint Review_ se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, _entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas_, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
 
-**27/04/2024**
-Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
 
-_Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._ 
 
-*************************************************
+Últimos detalles a definir, entre documentación, retoques en partes estéticas como contraste entre imágenes y color de letra en el
+banner del front. 
+
+Se realiza última revisión de backend antes de subir al repositorio.
+
+
+***
 
 # **_4. Sprint Retrospective (Retrospectiva del Sprint)_**
 
-**27/04/2024**
+**13/05/2024** 
 
-Somos un grupo que comenzamos a conocernos desde el primer día del Sprint, no habíamos trabajado nunca juntos, pero en su mayoría está conformado con programadores con experiencia en proyectos anteriores del ISPC. 
-La comunicación en ésta primera etapa fué fluída en al menos un 90%, sólo el integrante Fernando Ramos, no respondió a los mensajes de avisos ni aceptó la invitación de colaboración en el repositorio, habiendo tenido su última comunicación el día 16-4, y no responder nuestros avisos o correos. No tenemos idea de si continúa enfermo, o tuvo alguna otra dificultad personal, o bien si decidió no continuar con el avance del proyecto.
+En ésta etapa de trabajo se pudo notar la fluidez y versatilidad del trabajo en equipo entre cada uno de los integrantes.
+Tanto en la parte de front como back se hicieron reuniones específicas para ver problemas comunes y dar con la solución entre todos para poder avanzar con el proyecto.
+Como detalle influyente para mejorar, el principal desafío de presentó en un problema que tuvimos donde desaparecían archivos de configuraciónes del proyecto, tomando como medida la coordinación más precisa de pull y push al repositorio de cada uno de los integrantes.
 
-Por otro lado, se encontró buena predisposición en el resto de los integrantes durante el trabajo, concurrencia a reuniones, resolución de problemas al momento del desarrollo del proyecto, y flexibilidad para trabajar en partes del repositorio y documentación.
+***
 
-Como punto desafiante, la gran mayoría del equipo coincidió en tener dificultades al recordar algunos puntos técnicos o prácticos de las consignas a seguir durante el sprint, pero, la constante comunicación y predisposición del equipo, permitió poder avanzar para superar éstos detalles.
-
-En cuanto enfoque general, desde el principio del proyecto se acordó, que más allá de que cada integrante se especialice en un stack a lo largo del proyecto, tendríamos todos una chance también de participar en otra área de trabajo, para así conocer y tener práctica en las áreas que podríamos mejorar, teniendo así un equipo que tenga conocimiento y manejo de todos los aspectos del proyecto (backend-frontend y documentación).
-Se reflexionó sobre el sprint que acaba de finalizar.
-Se identificó qué salió bien, qué salió mal y qué se puede mejorar en el próximo sprint.
-
-_Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
-
-*************************************************
