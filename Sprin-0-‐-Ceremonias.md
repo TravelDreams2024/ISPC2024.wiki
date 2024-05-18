@@ -115,7 +115,7 @@ Debate sobre algunas funciones secundarias de la aplicación que decidimos quita
 
 Se comienza a organizar la 2da reunion de Meet.
 
-**19/04/2024 **
+**19/04/2024**
 
 Aclaración de dudas generales en clase de Proyecto Integrador. 
 
