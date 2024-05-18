@@ -1,5 +1,5 @@
 *************************************************
-# 1. Sprint Planning (Planificación del Sprint)
+# _**1. Sprint Planning (Planificación del Sprint)**_
 
 Frecuencia: Ocurre al comienzo de cada sprint.
 
