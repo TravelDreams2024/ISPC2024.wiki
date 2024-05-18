@@ -25,7 +25,7 @@ Temas tratados: Durante esta reunión, el equipo de Scrum colabora para seleccio
 
 
 *************************************************
-# 2. Daily Scrum (Reunión Diaria)
+# _**2. Daily Scrum (Reunión Diaria)**_
 
 Frecuencia: Ocurre diariamente.
 
@@ -86,7 +86,7 @@ progresar en mi trabajo?
 
 
 *************************************************
-# 3. Sprint Review (Revisión del Sprint) 
+# **_3. Sprint Review (Revisión del Sprint) _**
 
 Frecuencia: Ocurre al final de cada sprint.
 
@@ -104,7 +104,7 @@ Temas tratados: Durante esta reunión, el equipo de desarrollo presenta el traba
 
 
 *************************************************
-# 4. Sprint Retrospective (Retrospectiva del Sprint)
+# **_4. Sprint Retrospective (Retrospectiva del Sprint)_**
 
 Frecuencia: Ocurre al final de cada sprint, inmediatamente después de la revisión del sprint.
 
