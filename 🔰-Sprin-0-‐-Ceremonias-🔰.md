@@ -207,7 +207,7 @@ Ajustes de detalles de la Wiki y Documentación IEEE 830.
 # **_3. Sprint Review (Revisión del Sprint)_**
 <u> **NOTA</u>:** Sabemos que durante la ceremonia _Sprint Review_ se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, _entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas_, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
 
-**27/04/2024 **
+**27/04/2024**
 Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
 
 _Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._ 
@@ -216,7 +216,7 @@ _Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernande
 
 # **_4. Sprint Retrospective (Retrospectiva del Sprint)_**
 
-**27/04/2024 **
+**27/04/2024**
 
 Somos un grupo que comenzamos a conocernos desde el primer día del Sprint, no habíamos trabajado nunca juntos, pero en su mayoría está conformado con programadores con experiencia en proyectos anteriores del ISPC. 
 La comunicación en ésta primera etapa fué fluída en al menos un 90%, sólo el integrante Fernando Ramos, no respondió a los mensajes de avisos ni aceptó la invitación de colaboración en el repositorio, habiendo tenido su última comunicación el día 16-4, y no responder nuestros avisos o correos. No tenemos idea de si continúa enfermo, o tuvo alguna otra dificultad personal, o bien si decidió no continuar con el avance del proyecto.
