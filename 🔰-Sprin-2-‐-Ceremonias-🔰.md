@@ -58,7 +58,7 @@ Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez
 
 **Fecha** 
 
-Temas Tratados
+Temas tratados en Reunión
 
 Participantes
 
