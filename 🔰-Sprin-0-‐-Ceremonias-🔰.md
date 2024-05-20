@@ -4,6 +4,8 @@
 
 **Nota**: Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto.
 
+- [x] #739
+
 ⭐**09/04/2024** 
 
 El _Product Owner (ISPC)_ presenta los elementos del backlog del producto más prioritarios que deben considerarse para el sprint (Consignas, que se transformaran en el Backlog).
