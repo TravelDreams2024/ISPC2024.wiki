@@ -2,13 +2,8 @@
 
 # _**1. Sprint Planning (Planificación del Sprint)**_
 
-> [!NOTA]
+> [!NOTE]
 > Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto..
-
-
-**Nota**: Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto.
-
-- [x] #739
 
 ⭐**09/04/2024** 
 
@@ -16,7 +11,7 @@ El _Product Owner (ISPC)_ presenta los elementos del backlog del producto más p
 
 Discusión sobre los requisitos y criterios de aceptación de cada elemento.
 
-**`**Definición del Objetivo del Sprint:**`**
+- [x] #**`**Definición del Objetivo del Sprint:**`**
 
 Establecer un objetivo claro y alcanzable para el sprint que guía al equipo en cuanto a lo que se espera lograr.
 
