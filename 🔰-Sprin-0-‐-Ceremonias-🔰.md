@@ -11,37 +11,37 @@ El _Product Owner (ISPC)_ presenta los elementos del backlog del producto más p
 
 Discusión sobre los requisitos y criterios de aceptación de cada elemento.
 
-- [x] #**`Definición del Objetivo del Sprint:`**
+- [x] **`Definición del Objetivo del Sprint:`**
 
 Establecer un objetivo claro y alcanzable para el sprint que guía al equipo en cuanto a lo que se espera lograr.
 
 Asegurarse de que todos los miembros del equipo comprendan y acuerden este objetivo.
 
-**`Selección de Elementos del Backlog para el Sprint:`**
+- [x] **`Selección de Elementos del Backlog para el Sprint:`**
 
 El equipo de desarrollo analiza los elementos presentados y selecciona aquellos que creen que pueden completar durante el sprint, basándose en su capacidad y velocidad.
 
 Confirmar que los elementos seleccionados son manejables y que el equipo tiene una comprensión clara de lo que se necesita para completarlos.
 
-**`Descomposición de Tareas:`**
+- [x] **`Descomposición de Tareas:`**
 
 Dividir los elementos del backlog seleccionados en tareas más pequeñas y manejables.
 
 Estimar el esfuerzo requerido para cada tarea, utilizando técnicas como el Planning Poker o la estimación en puntos de historia.
 
-**`Asignación de Tareas y Responsabilidades:`**
+- [x] **`Asignación de Tareas y Responsabilidades:`**
 
 Asignar las tareas a los miembros del equipo, asegurándose de que cada tarea tenga un responsable claro.
 
 Asegurarse de que la carga de trabajo esté equilibrada entre los miembros del equipo.
 
-**`Preparación del Tablero de Tareas (Task Board o Tablero Kanban):`**
+- [x] **`Preparación del Tablero de Tareas (Task Board o Tablero Kanban):`**
 
 Configurar el tablero de tareas (ya sea físico o digital) para reflejar las tareas seleccionadas para el sprint.
 
 Asegurarse de que todas las tareas estén claramente visibles y organizadas por estado (por ejemplo, por hacer, en progreso, hecho).
 
-**`Revisión de la Capacidad del Equipo:`**
+- [x] **`Revisión de la Capacidad del Equipo:`**
 
 Evaluar la disponibilidad y capacidad del equipo para el sprint, considerando factores como vacaciones (hipotético), días libres, y otras responsabilidades.
 
