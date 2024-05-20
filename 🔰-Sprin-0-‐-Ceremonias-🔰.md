@@ -4,7 +4,7 @@
 
 **Nota**: Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto.
 
-<span style="background-color: yellow">Texto resaltado con fondo amarillo</span>
+<span style="background-color: green">Texto resaltado con fondo amarillo</span>
 
 
 **09/04/2024** 
