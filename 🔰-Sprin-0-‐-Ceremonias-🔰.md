@@ -4,7 +4,7 @@
 
 **Nota**: Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto.
 
-**09/04/2024** 
+⭐**09/04/2024** 
 
 El _Product Owner (ISPC)_ presenta los elementos del backlog del producto más prioritarios que deben considerarse para el sprint (Consignas, que se transformaran en el Backlog).
 
@@ -57,7 +57,7 @@ Ajustar el alcance del sprint si es necesario, para asegurarse de que los objeti
 
 
 
-**09/04/2024** (Parte 1)
+⭐**09/04/2024** (Parte 1)
 
 Se armó grupo de WhatsApp
 
@@ -69,7 +69,7 @@ Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto
 
 Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github) ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
 
-**10/04/2024** (Parte 2)
+⭐**10/04/2024** (Parte 2)
 
 Se puso encuesta en WhatsApp sobre la disponibilidad horaria para realizar la primera reunión Grupal. 
 
@@ -79,13 +79,13 @@ La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs
 
 Se incorporó al equipo el desarrollador Ariel Fernando Ortiz.
 
-**11/04/2024** (Parte 3)
+⭐**11/04/2024** (Parte 3)
 
 Se incorpora al grupo de trabajo Fernando Ramos, avisó que trabaja con horarios rotativos. 
 
 Se debatió un poco sobre tecnologías de trabajo, inteligencia artificial y el papel importante que juega como herramienta de trabajo.
 
-**12/04/2024** (Parte 4)
+⭐**12/04/2024** (Parte 4)
 
 Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. 
 
@@ -93,7 +93,7 @@ Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones
 
 Luego de aclarar dudas tras participar de la clase de proyecto integrador, comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar.
 
-**13/04/2024** (Parte 5)
+⭐**13/04/2024** (Parte 5)
 
 Elección del proyecto.
 
@@ -105,7 +105,7 @@ Asignación de Roles (Scrum Master / Development Team).
 
 Debate sobre las herramientas que se utilizarán en ésta primera etapa.
 
-**20/04/2024**  (Parte 6)
+⭐**20/04/2024**  (Parte 6)
 
 Distribución de tareas según las consignas dadas en el Sprint0.
 
@@ -127,7 +127,7 @@ Plan detallado para el sprint que se utilizará como guía durante las próximas
 
 <u> **NOTA</u>:**  Somos conscientes de que la _Ceremonia Daily Scrum_ debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
 
-**14/04/2024**
+⭐**14/04/2024**
 
 Creación del repositorio de trabajo.
 
@@ -138,13 +138,13 @@ El nombre del equipo seleccionado fué "Easy Travel 2024".
 
 Romina Navarrete presentó al equipo algunas de las ideas de mejoras de maquetación del front del proyecto en base a lo que necesita el proyecto.
 
-**15/04/2024**
+⭐**15/04/2024**
 
 Se presentaron algunas dificultades en la utilización de Github en algunos integrantes, pero fueron resueltos. 
 
 Se sigue revisando documentación y material externo para afrontar el proyecto.
 
-**16/04/2024**
+⭐**16/04/2024**
 
 Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde. 
 
@@ -154,11 +154,11 @@ Uno de los miembros del equipo, Fernando Ramos, estaba con dengue.
 
 Aclaración de dudas en clase de Proyecto Integrador. Puesta en común sobre qué versiones de programas utilizar para evitar conflictos entre todos.
 
-**17/04/2024**
+⭐**17/04/2024**
 
 Vista previa de designación de roles de trabajo en el proyecto: FrontEnd/Backend/Documentación.
 
-**18/04/2024**
+⭐**18/04/2024**
 
 Repaso de qué temas incluyen los stacks de FrontEnd, Backend para trabajar. 
 
@@ -168,7 +168,7 @@ Debate sobre algunas funciones secundarias de la aplicación que decidimos quita
 
 Se comienza a organizar la 2da reunion de Meet.
 
-**19/04/2024**
+⭐**19/04/2024**
 
 Aclaración de dudas generales en clase de Proyecto Integrador. 
 
@@ -176,11 +176,11 @@ Comenzamos a reafirmar versiones de programas a utilizar: NodeJS V20, Django V4.
 
 También vimos la posibilidad de trabajar con entornos virtuales en Django para manejar más de una versión.
 
-**21/04/2024**
+⭐**21/04/2024**
 
 Descanso, Romina y Claudio comenzaron a realizar pruebas de diferentes logos que podrían identificar a nuestra aplicación, se propone por mayoría del equipo el cambio de nombre del proyecto. "Travel Dreams".
 
-**22/04/2024**
+⭐**22/04/2024**
 
 Actualización y envío de formulario de equipo al ISPC presentando el nuevo nombre del proyecto "Travel Dreams". 
 
@@ -196,13 +196,13 @@ Se envió mensaje directo y reenvió por las dudas nueva invitación ante la dud
 
 Se ordenó el repositorio tal como lo había mencionado Romina, con una carpeta adicional llamada "old" que contenía todo lo trabajado anteriormente por el proyecto anterior.
 
-**23/04/2024**
+⭐**23/04/2024**
 
 Se siguen completando los detalles de las Issues como historias de usuario y asignando a cada miembro del equipo. 
 
 Se volvió a consultar de forma directa al integrante Fernando Ramos si recibió correctamente la invitación para colaborar en el repositorio, sin obtener ninguna respuesta.
 
-**24/04/2024**
+⭐**24/04/2024**
 
 Juan Soto comienza a trabajar en la instalación de DJANGO para dedicarse al back. 
 
@@ -214,7 +214,7 @@ Hay comunicación constante y fluida en el chat de WhatsApp, con al menos el 80%
 
 Claudio detectó algunos problemas con el formulario de documentación al momento de cargarlo/descargarlo al repositorio y el drive, no respeta el formato del diseño, además que desaparecen las imágenes.
 
-**25/04/2024**
+⭐**25/04/2024**
 
 Se registro algunos inconvenientes en la clonación del proyecto en el equipo de Romina, quien luego pudo dar con la solución.
 
@@ -224,19 +224,19 @@ Romina dio inicio a la edición de la Wiki, descripción del proyecto y categor�
 
 Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio completando la Wiki (Juan) y otra parte trabajando en la finalización del IEEE (Romina, Facundo, Claudio)
 
-**25/04/2024** 
+⭐**25/04/2024** 
 
 Definición de últimos detalles faltantes en el repositorio/documentación y tareas pendientes. Se procedió a limpiar el repositorio con toda la información del proyecto anterior, dejando detallado en el readme y wiki el enlace del contenido del mismo, para así mantener el orden y practicidad de nuestro trabajo. Se puso en común de qué forma abordar la nueva documentación, detallando los requerimientos y nuevo equipo de desarrolladores lo llevarán adelante.
 
 _Participantes: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G._
 
-**25/04/2024** 
+⭐**25/04/2024** 
 
 Puesta en punto y finalización de detalles de la documentación IEEE 830.
 
 _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
 
-**26/04/2024**
+⭐**26/04/2024**
 
 Ajustes de detalles de la Wiki y Documentación IEEE 830.
 
