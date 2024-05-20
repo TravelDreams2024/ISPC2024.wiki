@@ -10,7 +10,7 @@ El _Product Owner (ISPC)_ presenta los elementos del backlog del producto más p
 
 Discusión sobre los requisitos y criterios de aceptación de cada elemento.
 
-**Definición del Objetivo del Sprint:**
+**`**Definición del Objetivo del Sprint:**`**
 
 Establecer un objetivo claro y alcanzable para el sprint que guía al equipo en cuanto a lo que se espera lograr.
 
