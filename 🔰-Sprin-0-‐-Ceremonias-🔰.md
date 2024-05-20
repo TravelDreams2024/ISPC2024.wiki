@@ -2,7 +2,62 @@
 
 # _**1. Sprint Planning (Planificación del Sprint)**_
 
-<u> **NOTA</u>:**  Sabemos que la _Ceremonia de Sprint Planning_ o _Planificación del Sprint_ generalmente se realiza una o dos veces en condiciones óptimas. Sin embargo, en nuestro caso, se extendió a varias sesiones adicionales debido al extenso debate sobre el proyecto, las presentaciones, y las limitaciones de tiempo disponibles para los integrantes del equipo en cada reunión. 
+**Nota**: Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto.
+
+**09/04/2024** 
+<span style="background-color: yellow">
+**Revisión del Backlog del Producto:**
+</span>
+El _Product Owner (ISPC)_ presenta los elementos del backlog del producto más prioritarios que deben considerarse para el sprint.
+
+Discusión sobre los requisitos y criterios de aceptación de cada elemento.
+
+**Definición del Objetivo del Sprint:**
+
+Establecer un objetivo claro y alcanzable para el sprint que guía al equipo en cuanto a lo que se espera lograr.
+
+Asegurarse de que todos los miembros del equipo comprendan y acuerden este objetivo.
+
+**Selección de Elementos del Backlog para el Sprint:**
+
+El equipo de desarrollo analiza los elementos presentados y selecciona aquellos que creen que pueden completar durante el sprint, basándose en su capacidad y velocidad.
+
+Confirmar que los elementos seleccionados son manejables y que el equipo tiene una comprensión clara de lo que se necesita para completarlos.
+
+**Descomposición de Tareas:**
+
+Dividir los elementos del backlog seleccionados en tareas más pequeñas y manejables.
+
+Estimar el esfuerzo requerido para cada tarea, utilizando técnicas como el Planning Poker o la estimación en puntos de historia.
+
+**Asignación de Tareas y Responsabilidades:**
+
+Asignar las tareas a los miembros del equipo, asegurándose de que cada tarea tenga un responsable claro.
+
+Asegurarse de que la carga de trabajo esté equilibrada entre los miembros del equipo.
+
+**Preparación del Tablero de Tareas (Task Board o Tablero Kanban):**
+
+Configurar el tablero de tareas (ya sea físico o digital) para reflejar las tareas seleccionadas para el sprint.
+
+Asegurarse de que todas las tareas estén claramente visibles y organizadas por estado (por ejemplo, por hacer, en progreso, hecho).
+
+**Revisión de la Capacidad del Equipo:**
+
+Evaluar la disponibilidad y capacidad del equipo para el sprint, considerando factores como vacaciones (hipotético), días libres, y otras responsabilidades.
+
+Ajustar el alcance del sprint si es necesario, para asegurarse de que los objetivos sean realistas.
+
+
+
+
+
+
+
+
+
+
+
 
 **09/04/2024** (Parte 1)
 
