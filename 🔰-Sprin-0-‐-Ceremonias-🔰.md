@@ -1,72 +1,104 @@
 ***
+<details>
 
-# _**1. Sprint Planning (Planificación del Sprint)**_
+<summary> 1. Sprint Planning (Planificación del Sprint) </summary>
 
-> [!NOTE]
+
 > Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto..
 
-⭐**09/04/2024** 
+⭐**08/04/2024 (Parte 01 de 02)** 
 
-El _Product Owner (ISPC)_ presenta los elementos del backlog del producto más prioritarios que deben considerarse para el sprint (Consignas, que se transformaran en el Backlog).
+```
+Preparación Inicial
+```
+- [x] Presentación de primeros integrantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete, Natalia Gonzalez, Elias Oro, Juan G.Soto Valenzuela.
 
-Discusión sobre los requisitos y criterios de aceptación de cada elemento.
+- [x] Se expusieron posibles ideas de proyectos a seguir y breve introducción de cada uno de los integrantes del proyecto.
 
-- [x] **`Definición del Objetivo del Sprint:`**
+- [x] Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github), ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
 
-Establecer un objetivo claro y alcanzable para el sprint que guía al equipo en cuanto a lo que se espera lograr.
+- [x] Se puso encuesta en WhatsApp sobre la disponibilidad horaria para realizar la primera reunión grupal.
 
-Asegurarse de que todos los miembros del equipo comprendan y acuerden este objetivo.
+- [x] Consideración y discusión sobre el cambio de diseño y mejora de la accesibilidad del proyecto.
 
-- [x] **`Selección de Elementos del Backlog para el Sprint:`**
+- [x] Debate sobre la estética, nombre, logo y colores para mejorar la accesibilidad, se definieron los aspectos más relevantes de la aplicación web.
 
-El equipo de desarrollo analiza los elementos presentados y selecciona aquellos que creen que pueden completar durante el sprint, basándose en su capacidad y velocidad.
+- [x] Presentación de posible maqueta.
 
-Confirmar que los elementos seleccionados son manejables y que el equipo tiene una comprensión clara de lo que se necesita para completarlos.
+- [x] Se debatió un poco sobre tecnologías de trabajo, inteligencia artificial y el papel importante que juega como herramienta de trabajo.
 
-- [x] **`Descomposición de Tareas:`**
+- [x] Elección del proyecto.
 
-Dividir los elementos del backlog seleccionados en tareas más pequeñas y manejables.
+```
+Definición del Proyecto
+```
+- [x] Requerimientos del proyecto.
 
-Estimar el esfuerzo requerido para cada tarea, utilizando técnicas como el Planning Poker o la estimación en puntos de historia.
+- [x] Asignación de Roles (Scrum Master / Development Team).
 
-- [x] **`Asignación de Tareas y Responsabilidades:`**
+- [x] Se comenzaron a dar forma a las historias de usuario según los requerimientos del cliente en la app.
 
-Asignar las tareas a los miembros del equipo, asegurándose de que cada tarea tenga un responsable claro.
+- [x] Definimos entorno de trabajo.
 
-Asegurarse de que la carga de trabajo esté equilibrada entre los miembros del equipo.
+- [x] Debate sobre las herramientas que se utilizarán en esta primera etapa.
 
-- [x] **`Preparación del Tablero de Tareas (Task Board o Tablero Kanban):`**
+- [x] Además, se comenzaron a definir con qué Stack trabajará cada integrante durante el proyecto, quedando conformado de la siguiente manera:
 
-Configurar el tablero de tareas (ya sea físico o digital) para reflejar las tareas seleccionadas para el sprint.
+| Front End  | BackEnd |
+| ------------- | ------------- |
+| Elías Oro  | Juan G. Soto Valenzuela  |
+| Natalia Gonzalez  | Facundo Cascallares  |
+| Romina Navarrete  |   |
+| Claudio Fernandez  |   |
 
-Asegurarse de que todas las tareas estén claramente visibles y organizadas por estado (por ejemplo, por hacer, en progreso, hecho).
+***
+⭐**09/04/2024 (Parte 02 de 02)**
 
-- [x] **`Revisión de la Capacidad del Equipo:`**
+```
+Planificación del Trabajo
+```
+- [x] El _Product Owner (ISPC)_ presenta los elementos del backlog del producto más prioritarios que deben considerarse para el sprint (Consignas, que se transformaran en el _Product Backlog_).
 
-Evaluar la disponibilidad y capacidad del equipo para el sprint, considerando factores como vacaciones (hipotético), días libres, y otras responsabilidades.
+- [x] Discusión sobre los requisitos y criterios de aceptación de cada elemento.
 
-Ajustar el alcance del sprint si es necesario, para asegurarse de que los objetivos sean realistas.
+- [x] Selección de Elementos del Backlog para el Sprint. Dividir los elementos del backlog seleccionados en tareas más pequeñas y manejables. Estimar el esfuerzo requerido para cada tarea.
+
+```
+Planificación del Sprint
+```
+- [x] Plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
+
+- [x] Con esta organización, los temas de planificación están ordenados cronológicamente y agrupados en fases lógicas de preparación, definición, planificación del trabajo, y planificación del sprint.
+
+</details>
+
+
+<details>
+
+<summary> 2. Daily Scrum (Reunión Diaria) </summary>
+
+</details>
 
 
 
-
-
-
-
-
-
-
-
-
-⭐**09/04/2024** (Parte 1)
 
 Se armó grupo de WhatsApp
+Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
+Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
 
-Presentación de primeros integrantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete, Natalia Gonzalez, Elias Oro, Juan G.Soto Valenzuela.
+La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
+
+⭐**11/04/2024** (Parte 3)
+
+Se incorpora al grupo de trabajo Fernando Ramos, avisó que trabaja con horarios rotativos. 
+Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. 
+Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones y modificaciones podrían realizarse. 
+Luego de aclarar dudas tras participar de la clase de proyecto integrador, comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar.
+
+
 
 Se expusieron posibles ideas de proyectos a seguir y breve introducción de cada uno de los integrantes del proyecto. 
 
-Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
 
 Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github) ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
 
@@ -88,11 +120,9 @@ Se debatió un poco sobre tecnologías de trabajo, inteligencia artificial y el 
 
 ⭐**12/04/2024** (Parte 4)
 
-Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. 
 
-Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones y modificaciones podrían realizarse. 
 
-Luego de aclarar dudas tras participar de la clase de proyecto integrador, comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar.
+
 
 ⭐**13/04/2024** (Parte 5)
 
