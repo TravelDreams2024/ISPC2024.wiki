@@ -51,6 +51,7 @@ Definición del Proyecto
 | Natalia Gonzalez  | Facundo Cascallares  |
 | Romina Navarrete  |   |
 | Claudio Fernandez  |   |
+| Emmanuel Cantarino |   |
 
 ***
 ⭐**09/04/2024 (Parte 02 de 02)**
