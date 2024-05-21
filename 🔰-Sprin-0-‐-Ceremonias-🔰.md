@@ -6,7 +6,7 @@
 
 > Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto..
 
-⭐**08/04/2024 (Parte 01 de 02)** 
+⭐**08/04/2024 (Parte 01 de 02)**
 
 ```
 Preparación Inicial
@@ -45,7 +45,7 @@ Definición del Proyecto
 - [x] Además, se comenzaron a definir con qué Stack trabajará cada integrante durante el proyecto, quedando conformado de la siguiente manera:
 
 | Front End  | BackEnd |
-| ------------- | ------------- |
+|  :---:   |  :---:   |
 | Elías Oro  | Juan G. Soto Valenzuela  |
 | Natalia Gonzalez  | Facundo Cascallares  |
 | Romina Navarrete  |   |
@@ -53,7 +53,6 @@ Definición del Proyecto
 
 ***
 ⭐**09/04/2024 (Parte 02 de 02)**
-
 ```
 Planificación del Trabajo
 ```
@@ -72,124 +71,60 @@ Planificación del Sprint
 
 </details>
 
-
 <details>
 
 <summary> 2. Daily Scrum (Reunión Diaria) </summary>
 
-</details>
-
-
-
-
-Se armó grupo de WhatsApp
-Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
-Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
-
-La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
-
-⭐**11/04/2024** (Parte 3)
-
-Se incorpora al grupo de trabajo Fernando Ramos, avisó que trabaja con horarios rotativos. 
-Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. 
-Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones y modificaciones podrían realizarse. 
-Luego de aclarar dudas tras participar de la clase de proyecto integrador, comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar.
-
-
-
-Se expusieron posibles ideas de proyectos a seguir y breve introducción de cada uno de los integrantes del proyecto. 
-
-
-Para mejor organización se creó un drive donde comenzamos a ingresar los datos de cada integrante (mail-github) ideas de proyectos propuestos y enlaces de interés para tener en cuenta en el desarrollo del proyecto.
-
-⭐**10/04/2024** (Parte 2)
-
-Se puso encuesta en WhatsApp sobre la disponibilidad horaria para realizar la primera reunión Grupal. 
-
-Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
-
-La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
-
-Se incorporó al equipo el desarrollador Ariel Fernando Ortiz.
-
-⭐**11/04/2024** (Parte 3)
-
-Se incorpora al grupo de trabajo Fernando Ramos, avisó que trabaja con horarios rotativos. 
-
-Se debatió un poco sobre tecnologías de trabajo, inteligencia artificial y el papel importante que juega como herramienta de trabajo.
-
-⭐**12/04/2024** (Parte 4)
-
-
-
-
-
-⭐**13/04/2024** (Parte 5)
-
-Elección del proyecto.
-
-Requerimientos del proyecto.
-
-Consideración y discusión sobre el cambio de diseño y mejora de la accesibilidad del proyecto.
-
-Asignación de Roles (Scrum Master / Development Team).
-
-Debate sobre las herramientas que se utilizarán en ésta primera etapa.
-
-⭐**20/04/2024**  (Parte 6)
-
-Distribución de tareas según las consignas dadas en el Sprint0.
-
-Se comenzaron a dar forma a las historias de usuario según los requerimientos del cliente en la app.
-
-Además, se comenzaron a definir con qué Stack trabajará cada integrante durante el proyecto, quedando conformado de la siguiente manera: FrontEnd : Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez.  Backend: Facundo Cascallares, Juan G. Soto Valenzuela.
-
-Definimos entorno de trabajo.
-
-Presentación de posible maqueta. 
-
-Debate sobre la estética, nombre, logo y colores para mejorar la accesibilidad, se definieron los aspectos más relevantes de la aplicación web. 
-
-Plan detallado para el sprint que se utilizará como guía durante las próximas semanas.
-
-***
-
-# _**2. Daily Scrum (Reunión Diaria)**_
-
 <u> **NOTA</u>:**  Somos conscientes de que la _Ceremonia Daily Scrum_ debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
 
+⭐**10/04/2024** (Parte 2 Borrar)
+_Tareas Completadas_: Se incorporó al equipo el desarrollador Ariel Fernando Ortiz. Se armó grupo de WhatsApp. La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
+_Plan de Trabajo_: Lectura y Conseguir nuevos Integrantes para el equipo de desarrollo.
+_Bloqueadores_: Desafios esperados que se presentan en la lectura y asimilacion de los contenidos.
+
+⭐**11/04/2024** (Parte 3 Borrar )
+_Tareas Completadas_: Se incorpora al grupo de trabajo Fernando Ramos (Recordar que tenemos 2 Fernandos), avisó que trabaja con horarios rotativos. 
+_Plan de Trabajo_: Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones y modificaciones podrían realizarse.
+_Bloqueadores_:  Desafios esperados que se presentan en la lectura y asimilacion de los contenidos.
+
+⭐**12/04/2024** (Parte 4 Borrar)
+_Tareas Completadas_: Aclaramos dudas participando en la clase
+_Plan de Trabajo_: comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar. Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
+_Bloqueadores_: Desafios esperados que se presentan en la lectura y asimilacion de los contenidos.
+
+⭐**13/04/2024** (Parte 5 Borrar)
+_Tareas Completadas_: La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
+_Plan de Trabajo_: Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
+_Bloqueadores_:  Desafios esperados que se presentan en la lectura y asimilacion de los contenidos.
+
 ⭐**14/04/2024**
-
-Creación del repositorio de trabajo.
-
-Se enviaron las invitaciones de colaboradores a los miembros del equipo.
-
-Se subió entrega de planilla de nombre de equipo y presentación de integrantes a las autoridades el ISPC. 
-El nombre del equipo seleccionado fué "Easy Travel 2024". 
-
-Romina Navarrete presentó al equipo algunas de las ideas de mejoras de maquetación del front del proyecto en base a lo que necesita el proyecto.
+_Tareas Completadas_: Creación del repositorio de trabajo. Se enviaron las invitaciones de colaboradores a los miembros del equipo.Se subió entrega de planilla de nombre de equipo y presentación de integrantes a las autoridades el ISPC. El nombre del equipo seleccionado fué "Easy Travel 2024". 
+_Plan de Trabajo_: Romina Navarrete presentó al equipo algunas de las ideas de mejoras de maquetación del front del proyecto en base a lo que necesita el proyecto.
+_Bloqueadores_: Desafios esperados que se presentan en la lectura y asimilacion de los contenidos.
 
 ⭐**15/04/2024**
-
-Se presentaron algunas dificultades en la utilización de Github en algunos integrantes, pero fueron resueltos. 
-
-Se sigue revisando documentación y material externo para afrontar el proyecto.
+_Tareas Completadas_: Se sigue revisando documentación y material externo para afrontar el proyecto.
+_Plan de Trabajo_: Se sigue revisando documentación y material externo para afrontar el proyecto.
+_Bloqueadores_: Se presentaron algunas dificultades en la utilización de Github en algunos integrantes, pero fueron resueltos.
 
 ⭐**16/04/2024**
-
-Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde. 
-
-Se editó formulario de equipo agregando a los nuevos integrantes. 
-
-Uno de los miembros del equipo, Fernando Ramos, estaba con dengue. 
-
-Aclaración de dudas en clase de Proyecto Integrador. Puesta en común sobre qué versiones de programas utilizar para evitar conflictos entre todos.
+_Tareas Completadas_: Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde.Se editó formulario de equipo agregando a los nuevos integrantes. Uno de los miembros del equipo, Fernando Ramos, estaba con dengue. 
+_Plan de Trabajo_: Aclaración de dudas en clase de Proyecto Integrador.
+_Bloqueadores_: Puesta en común sobre qué versiones de programas utilizar para evitar conflictos entre todos.
 
 ⭐**17/04/2024**
-
-Vista previa de designación de roles de trabajo en el proyecto: FrontEnd/Backend/Documentación.
+_Tareas Completadas_: Instalamos todos las mismas versiones del entorno de desarrollo requerido.
+_Plan de Trabajo_:  Se sigue revisando documentación y material externo para afrontar el proyecto.
+_Bloqueadores_: Desafios esperados que se presentan en la lectura y asimilacion de los contenidos.
 
 ⭐**18/04/2024**
+_Tareas Completadas_: 
+_Plan de Trabajo_: 
+_Bloqueadores_: 
+
+
+
+
 
 Repaso de qué temas incluyen los stacks de FrontEnd, Backend para trabajar. 
 
@@ -206,6 +141,14 @@ Aclaración de dudas generales en clase de Proyecto Integrador.
 Comenzamos a reafirmar versiones de programas a utilizar: NodeJS V20, Django V4.2, Angular 17, Python V3.12. 
 
 También vimos la posibilidad de trabajar con entornos virtuales en Django para manejar más de una versión.
+
+⭐**20/04/2024** (Parte 6)
+Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
+Se sigue revisando documentación y material externo para afrontar el proyecto.
+
+
+--------------------
+
 
 ⭐**21/04/2024**
 
@@ -270,6 +213,13 @@ _Participantes: Facundo Cascallares, Claudio Fernandez, Romina Navarrete._
 ⭐**26/04/2024**
 
 Ajustes de detalles de la Wiki y Documentación IEEE 830.
+
+
+
+</details>
+
+
+
 
 
 
