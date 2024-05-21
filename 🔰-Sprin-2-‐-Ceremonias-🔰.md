@@ -235,6 +235,6 @@ AQUI AGREGAR EL TEXTO
 
 Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
 
-[💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva%20de%20Sprint%201/5286884)
+[💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva%20de%20Sprint%202/5286923)
 
 </details>
