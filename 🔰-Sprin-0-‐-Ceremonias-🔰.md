@@ -91,7 +91,7 @@ Planificación del Sprint
 
 - [x] _Plan de Trabajo_: Se presentó como posibilidad link del repositorio del proyecto anterior (Easy Travel) a los integrantes. Se comenzó a debatir en caso de ser optado por la mayoría, qué optimizaciones y modificaciones podrían realizarse.
 
-- [x] _Bloqueadores_:  
+- [x] _Bloqueadores_: 👍
 
 ⭐**12/04/2024** (Parte 4 Borrar)
 
@@ -99,7 +99,7 @@ Planificación del Sprint
 
 - [x] _Plan de Trabajo_: comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar. Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**13/04/2024** (Parte 5 Borrar)
 
@@ -107,7 +107,7 @@ Planificación del Sprint
 
 - [x] _Plan de Trabajo_: Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G.
 
@@ -117,7 +117,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 - [x] _Plan de Trabajo_: Romina Navarrete presentó al equipo algunas de las ideas de mejoras de maquetación del front del proyecto en base a lo que necesita el proyecto.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**15/04/2024**
 
@@ -141,7 +141,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 - [x] _Plan de Trabajo_:  Se sigue revisando documentación y material externo para afrontar el proyecto.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**18/04/2024**
 
@@ -149,7 +149,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 - [x] _Plan de Trabajo_: Debate sobre algunas funciones secundarias de la aplicación que decidimos quitar (publicidad) para centrarnos en el funcionamiento concreto de loguearse, comprar productos (vuelos/paquetes de viaje) y actualizar-agregar-eliminar stock de productos. Se comienza a organizar la 2da reunion de Meet.
 
-- [x] _Bloqueadores_:
+- [x] _Bloqueadores_: 👍
 
 ⭐**19/04/2024**
 
@@ -157,7 +157,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 - [x] _Plan de Trabajo_: Comenzamos a reafirmar versiones de programas a utilizar: NodeJS V20, Django V4.2, Angular 17, Python V3.12.También vimos la posibilidad de trabajar con entornos virtuales en Django para manejar más de una versión.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**20/04/2024** (Parte 6 borrar)
 
@@ -165,7 +165,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 - [x] _Plan de Trabajo_: Se sigue revisando documentación y material externo para afrontar el proyecto.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, ,Franco Trivini, Emmanuel Cantarino, Soto Valenzuela Juan G.
 
@@ -175,7 +175,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 - [x] _Plan de Trabajo_: Se sigue revisando documentación y material externo para afrontar el proyecto.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**22/04/2024**
 
@@ -191,7 +191,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 - [x] _Plan de Trabajo_: Se siguen completando los detalles de las Issues como historias de usuario y asignando a cada miembro del equipo.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**24/04/2024**
 
@@ -207,7 +207,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 - [x] _Plan de Trabajo_: Romina dio inicio a la edición de la Wiki, descripción del proyecto y categorías del Kanban. Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio completando la Wiki (Juan) y otra parte trabajando en la finalización del IEEE (Romina, Facundo, Claudio)
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 _Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G.
 
@@ -217,7 +217,7 @@ _Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Rom
 
 - [x] _Plan de Trabajo_: Definición de últimos detalles faltantes en el repositorio/documentación y tareas pendientes. 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 _Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G.
 
@@ -227,17 +227,17 @@ _Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Rom
 
 - [x] _Plan de Trabajo_: Puesta en punto y finalización de detalles de la documentación IEEE 830.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 _Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G.
 
 ⭐**26/04/2024**
 
-- [x] _Tareas Completadas_: 
+- [x] _Tareas Completadas_: Puesta en punto y finalización de detalles de la documentación IEEE 830.
 
 - [x] _Plan de Trabajo_: Claudio y Romina realizaron Ajustes de algunos detalles de detalles de la Wiki y Documentación IEEE 830.
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 </details>
 
