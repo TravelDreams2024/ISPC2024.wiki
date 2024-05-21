@@ -9,7 +9,7 @@
 ***
 ⭐**01/05/2024 (Parte 01 de 03)**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 ```
 Planificación del Trabajo
 ```
@@ -19,7 +19,7 @@ Planificación del Trabajo
 
 ⭐**02/05/2024 (Parte 02 de 03)**
 
-⭐_Participantes:_ Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes:_ Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 - [x] Se aclararon dudas sobre el proyecto.
 
@@ -30,7 +30,7 @@ Planificación del Trabajo
 
 ⭐**03/05/2024 (Parte 02 de 03)**
 
-_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 ```
 Observaciones y Posibles Mejoras
 ```
@@ -56,7 +56,7 @@ Planificación del Sprint
 
 ⭐**04/05/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 - [x] _Tareas Completadas_: 👍
 
@@ -66,7 +66,7 @@ Planificación del Sprint
 
 ⭐**06/05/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 - [x] _Tareas Completadas_: Reunión de equipo front.
 
@@ -76,7 +76,7 @@ Planificación del Sprint
 
 ⭐**07/05/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 - [x] _Tareas Completadas_: Revisamos y actualizamos los issues en nuestro tablero de proyecto. También trabajamos en las cards de productos para nuestro sitio web.
 
@@ -86,7 +86,7 @@ Planificación del Sprint
 
 ⭐**08/05/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 - [x] _Tareas Completadas_: Banner principal
 
@@ -96,7 +96,7 @@ Planificación del Sprint
 
 ⭐**09/05/2024**
 
-⭐_Participantes_: Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 - [x] _Tareas Completadas_: Sección de destinos
 
@@ -106,7 +106,7 @@ Planificación del Sprint
 
 ⭐**10/05/2024**
 
-⭐_Participantes_: Romina Navarrete, Claudio Fernandez, Facundo Cascallares, Soto Valenzuela Juan G.
+⭐ _Participantes_: Romina Navarrete, Claudio Fernandez, Facundo Cascallares, Soto Valenzuela Juan G.
 
 - [x] _Tareas Completadas_: Revisión de trabajo backend / FrontEnd.
 
@@ -116,7 +116,7 @@ Planificación del Sprint
 
 ⭐**11/05/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 - [x] _Tareas Completadas_: Revisión de trabajo backend / FrontEnd.
 
@@ -126,7 +126,7 @@ Planificación del Sprint
 
 ⭐**12/05/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 - [x] _Tareas Completadas_: Página 404 not found del proyecto
 
@@ -144,7 +144,7 @@ Planificación del Sprint
 
 ⭐**13/05/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 Últimos detalles a definir, entre documentación, retoques en partes estéticas como contraste entre imágenes y color de letra en el banner del front.
 
@@ -159,7 +159,7 @@ Se realiza última revisión de backend antes de subir al repositorio.
 
 ⭐**27/04/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
 
