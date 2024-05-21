@@ -1,0 +1,1 @@
+El integrante Fernando Ramos, no respondió a los mensajes de avisos ni aceptó la invitación de colaboración en el repositorio, habiendo tenido su última comunicación el día 16-4, y no responder nuestros avisos o correos. No tenemos idea de si continúa enfermo, o tuvo alguna otra dificultad personal, o bien si decidió no continuar con el avance del proyecto.
