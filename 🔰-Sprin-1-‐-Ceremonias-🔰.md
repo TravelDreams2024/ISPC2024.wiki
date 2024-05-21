@@ -29,6 +29,7 @@ Planificación del Trabajo
 - [x] Selección de Elementos del Backlog para el Sprint. Dividir los elementos del backlog seleccionados en tareas más pequeñas y manejables. Estimar el esfuerzo requerido para cada tarea.
 
 ⭐**03/05/2024 (Parte 02 de 03)**
+
 _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 ```
 Observaciones y Posibles Mejoras
