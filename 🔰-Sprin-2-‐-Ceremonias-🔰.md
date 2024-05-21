@@ -9,7 +9,7 @@
 ***
 ⭐**18/05/2024**
 
-⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
+⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 ```
 Planificación del Trabajo
 ```
@@ -42,171 +42,173 @@ Planificación del Sprint
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_:
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_:
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_:
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍 
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍 
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_:
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_:
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍 
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_:
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍 
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍 
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍 
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_:
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍
 
 ⭐**//2024**
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_: 👍
+- [x] _Tareas Completadas_: 
 
 - [x] _Plan de Trabajo_: 
 
-- [x] _Bloqueadores_: 
+- [x] _Bloqueadores_: 👍 
+
+</details>
 
 <details>
 
