@@ -8,6 +8,7 @@
 
 ⭐**08/04/2024 (Parte 01 de 02)**
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete
 ```
 Preparación Inicial
 ```
@@ -53,6 +54,8 @@ Definición del Proyecto
 
 ***
 ⭐**09/04/2024 (Parte 02 de 02)**
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete
 ```
 Planificación del Trabajo
 ```
@@ -79,6 +82,8 @@ Planificación del Sprint
 
 ⭐**10/04/2024** (Parte 2 Borrar)
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
 - [x] _Tareas Completadas_: Se incorporó al equipo el desarrollador Ariel Fernando Ortiz. Se armó grupo de WhatsApp. La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
 
 - [x] _Plan de Trabajo_: Lectura y Conseguir nuevos Integrantes para el equipo de desarrollo.
@@ -86,6 +91,8 @@ Planificación del Sprint
 - [x] _Bloqueadores_: Desafios propios de la interpretacion y asimilacion de los contenidos.
 
 ⭐**11/04/2024** (Parte 3 Borrar )
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Se incorpora al grupo de trabajo Fernando Ramos (Recordar que tenemos 2 Fernandos), avisó que trabaja con horarios rotativos.
 
@@ -95,6 +102,8 @@ Planificación del Sprint
 
 ⭐**12/04/2024** (Parte 4 Borrar)
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+
 - [x] _Tareas Completadas_: Aclaramos dudas participando en la clase.
 
 - [x] _Plan de Trabajo_: comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar. Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
@@ -103,15 +112,19 @@ Planificación del Sprint
 
 ⭐**13/04/2024** (Parte 5 Borrar)
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+
 - [x] _Tareas Completadas_: La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
 
 - [x] _Plan de Trabajo_: Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
 
 - [x] _Bloqueadores_: 👍
 
-_Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G.
+⭐ _Participantes_: Elías Oro ▪️ Natalia Gonzalez ▪️ Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G.
 
 ⭐**14/04/2024**
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Creación del repositorio de trabajo. Se enviaron las invitaciones de colaboradores a los miembros del equipo.Se subió entrega de planilla de nombre de equipo y presentación de integrantes a las autoridades el ISPC. El nombre del equipo seleccionado fué "Easy Travel 2024". 
 
@@ -121,6 +134,8 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 ⭐**15/04/2024**
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+
 - [x] _Tareas Completadas_: Se sigue revisando documentación y material externo para afrontar el proyecto.
 
 - [x] _Plan de Trabajo_: Se sigue revisando documentación y material externo para afrontar el proyecto.
@@ -128,6 +143,8 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 - [x] _Bloqueadores_: Se presentaron algunas dificultades en la utilización de Github en algunos integrantes, pero fueron resueltos.
 
 ⭐**16/04/2024**
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde.Se editó formulario de equipo agregando a los nuevos integrantes. Uno de los miembros del equipo, Fernando Ramos, estaba con dengue. 
 
@@ -137,6 +154,8 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 ⭐**17/04/2024**
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+
 - [x] _Tareas Completadas_: Instalamos todos las mismas versiones del entorno de desarrollo requerido.
 
 - [x] _Plan de Trabajo_:  Se sigue revisando documentación y material externo para afrontar el proyecto.
@@ -144,6 +163,8 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 - [x] _Bloqueadores_: 👍
 
 ⭐**18/04/2024**
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Repaso de qué temas incluyen los stacks de FrontEnd, Backend para trabajar.Se estudió documentación externa de Angular17. 
 
@@ -153,6 +174,8 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 ⭐**19/04/2024**
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+
 - [x] _Tareas Completadas_: Aclaración de dudas generales en clase de Proyecto Integrador. 
 
 - [x] _Plan de Trabajo_: Comenzamos a reafirmar versiones de programas a utilizar: NodeJS V20, Django V4.2, Angular 17, Python V3.12.También vimos la posibilidad de trabajar con entornos virtuales en Django para manejar más de una versión.
@@ -161,15 +184,17 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 ⭐**20/04/2024** (Parte 6 borrar)
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos ▪️ Franco Trivini
+
 - [x] _Tareas Completadas_: Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo.
 
 - [x] _Plan de Trabajo_: Se sigue revisando documentación y material externo para afrontar el proyecto.
 
 - [x] _Bloqueadores_: 👍
 
-_Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, ,Franco Trivini, Emmanuel Cantarino, Soto Valenzuela Juan G.
-
 ⭐**21/04/2024**
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Romina y Claudio comenzaron a realizar pruebas de diferentes logos que podrían identificar a nuestra aplicación, se propone por mayoría del equipo el cambio de nombre del proyecto. "Travel Dreams".
 
@@ -179,6 +204,8 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 ⭐**22/04/2024**
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+
 - [x] _Tareas Completadas_: Actualización y envío de formulario de equipo al ISPC presentando el nuevo nombre del proyecto "Travel Dreams".Algunas de las historias de usuaro que se plantaron en el excel del drive de trabajo, fueron creadas por Emanuel y Juan, asignandolás a todo el equipo para su posterior detalle. Emmanuel comenzó a trabajar en la creación de las Milestones del repositorio, y Kanban. Romina comentó que debíamos reacomodar el contenido del repositorio (estaban muchas carpetas y archivos del proyecto anterior, sueltos en la rama main), Teniendo que estar sólo las carpetas siguientes : Backend-FrontEnd-Documentación.  Se ordenó el repositorio tal como lo había mencionado Romina, con una carpeta adicional llamada "old" que contenía todo lo trabajado anteriormente por el proyecto anterior.
 
 - [x] _Plan de Trabajo_:  Se sigue revisando documentación y material externo para afrontar el proyecto.
@@ -186,6 +213,8 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 - [x] _Bloqueadores_: Juan G. Soto, dió aviso a Fernando Ramos, que su invitación a colaborar en el repositorio, aún figuraba pendiente (sin aceptar) por parte de él. Se envió mensaje directo y reenvió por las dudas nueva invitación ante la duda de que no lo haya recibido correctamente.
 
 ⭐**23/04/2024**
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Se volvió a consultar de forma directa al integrante Fernando Ramos si recibió correctamente la invitación para colaborar en el repositorio, sin obtener ninguna respuesta.
 
@@ -195,6 +224,8 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
 ⭐**24/04/2024**
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
 - [x] _Tareas Completadas_: Romina comienza a trabajar sobre el readme del repositorio. Hay comunicación constante y fluida en el chat de WhatsApp, con al menos el 80% del grupo. 
 
 - [x] _Plan de Trabajo_: Juan Soto comienza a trabajar en la instalación de DJANGO para dedicarse al back. Claudio comenzó a trabajar en la Edición del IEEE junto a Facundo Cascallares y Elías y Romina.
@@ -203,15 +234,17 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navar
 
  ⭐**25/04/2024**
 
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
 - [x] _Tareas Completadas_: Se registro algunos inconvenientes en la clonación del proyecto en el equipo de Romina, quien luego pudo dar con la solución.Se eliminó la carpeta "old" que contenía información del proyecto anterior, y en su lugar, se especificó link de repositorio en el readme y wiki del repositorio para su eventual consulta, con el fin de mantener limpio nuestra área de trabajo y evitar exceso de información sin utilizar.
 
 - [x] _Plan de Trabajo_: Romina dio inicio a la edición de la Wiki, descripción del proyecto y categorías del Kanban. Se conformaron 2 subdivisiones de equipos 1 parte trabajando en el repositorio completando la Wiki (Juan) y otra parte trabajando en la finalización del IEEE (Romina, Facundo, Claudio)
 
 - [x] _Bloqueadores_: 👍
 
-_Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G.
-
 ⭐**25/04/2024** 
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Romina Navarrete
 
 - [x] _Tareas Completadas_: Se procedió a limpiar el repositorio con toda la información del proyecto anterior, dejando detallado en el readme y wiki el enlace del contenido del mismo, para así mantener el orden y practicidad de nuestro trabajo. Se puso en común de qué forma abordar la nueva documentación, detallando los requerimientos y nuevo equipo de desarrolladores lo llevarán adelante.
 
@@ -219,9 +252,9 @@ _Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Rom
 
 - [x] _Bloqueadores_: 👍
 
-_Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G.
-
 ⭐**25/04/2024** 
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Romina Navarrete
 
 - [x] _Tareas Completadas_: Definición de últimos detalles faltantes en el repositorio/documentación y tareas pendientes. 
 
@@ -229,9 +262,9 @@ _Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Rom
 
 - [x] _Bloqueadores_: 👍
 
-_Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G.
-
 ⭐**26/04/2024**
+
+⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Puesta en punto y finalización de detalles de la documentación IEEE 830.
 
@@ -249,9 +282,9 @@ _Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Rom
 
 ⭐**27/04/2024**
 
-Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
+⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
-_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
 
 </details>
 
@@ -262,11 +295,12 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernand
 
 ⭐**27/04/2024**
 
+⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+
 Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
 
 [💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva/5286168)
 
-_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
 
 </details>
