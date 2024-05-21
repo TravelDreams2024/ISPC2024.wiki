@@ -262,17 +262,12 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernand
 
 ⭐**27/04/2024**
 
+https://ideaboardz.com/for/Retrospectiva/5286168
+
 Somos un grupo que comenzamos a conocernos desde el primer día del Sprint, no habíamos trabajado nunca juntos, pero en su mayoría está conformado con programadores con experiencia en proyectos anteriores del ISPC. 
-La comunicación en ésta primera etapa fué fluída en al menos un 90%, sólo el integrante Fernando Ramos, no respondió a los mensajes de avisos ni aceptó la invitación de colaboración en el repositorio, habiendo tenido su última comunicación el día 16-4, y no responder nuestros avisos o correos. No tenemos idea de si continúa enfermo, o tuvo alguna otra dificultad personal, o bien si decidió no continuar con el avance del proyecto.
-
-Por otro lado, se encontró buena predisposición en el resto de los integrantes durante el trabajo, concurrencia a reuniones, resolución de problemas al momento del desarrollo del proyecto, y flexibilidad para trabajar en partes del repositorio y documentación.
-
-Como punto desafiante, la gran mayoría del equipo coincidió en tener dificultades al recordar algunos puntos técnicos o prácticos de las consignas a seguir durante el sprint, pero, la constante comunicación y predisposición del equipo, permitió poder avanzar para superar éstos detalles.
-
-En cuanto enfoque general, desde el principio del proyecto se acordó, que más allá de que cada integrante se especialice en un stack a lo largo del proyecto, tendríamos todos una chance también de participar en otra área de trabajo, para así conocer y tener práctica en las áreas que podríamos mejorar, teniendo así un equipo que tenga conocimiento y manejo de todos los aspectos del proyecto (backend-frontend y documentación).
-Se reflexionó sobre el sprint que acaba de finalizar.
-Se identificó qué salió bien, qué salió mal y qué se puede mejorar en el próximo sprint.
+El integrante Fernando Ramos, no respondió a los mensajes de avisos ni aceptó la invitación de colaboración en el repositorio, habiendo tenido su última comunicación el día 16-4, y no responder nuestros avisos o correos. No tenemos idea de si continúa enfermo, o tuvo alguna otra dificultad personal, o bien si decidió no continuar con el avance del proyecto.
 
 _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+
 
 </details>
