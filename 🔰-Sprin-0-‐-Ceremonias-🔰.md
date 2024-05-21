@@ -8,7 +8,7 @@
 
 ⭐**08/04/2024 (Parte 01 de 02)**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete
 ```
 Preparación Inicial
 ```
@@ -55,7 +55,7 @@ Definición del Proyecto
 ***
 ⭐**09/04/2024 (Parte 02 de 02)**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete
 ```
 Planificación del Trabajo
 ```
@@ -80,9 +80,9 @@ Planificación del Sprint
 
 <u> **NOTA</u>:**  Somos conscientes de que la _Ceremonia Daily Scrum_ debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
 
-⭐**10/04/2024** (Parte 2 Borrar)
+⭐**10/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Se incorporó al equipo el desarrollador Ariel Fernando Ortiz. Se armó grupo de WhatsApp. La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
 
@@ -90,9 +90,9 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: Desafios propios de la interpretacion y asimilacion de los contenidos.
 
-⭐**11/04/2024** (Parte 3 Borrar )
+⭐**11/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Se incorpora al grupo de trabajo Fernando Ramos (Recordar que tenemos 2 Fernandos), avisó que trabaja con horarios rotativos.
 
@@ -100,9 +100,9 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: 👍
 
-⭐**12/04/2024** (Parte 4 Borrar)
+⭐**12/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino  ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Aclaramos dudas participando en la clase.
 
@@ -110,9 +110,9 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: 👍
 
-⭐**13/04/2024** (Parte 5 Borrar)
+⭐**13/04/2024** 
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete
 
 - [x] _Tareas Completadas_: La votación de horarios quedó en su mayoría, fin de semana luego de las 19hrs. Comenzamos a compartir links de recursos de interés, que serían de posible ayuda para el proyecto. 
 
@@ -120,11 +120,9 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: 👍
 
-⭐ _Participantes_: Elías Oro ▪️ Natalia Gonzalez ▪️ Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G.
-
 ⭐**14/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Creación del repositorio de trabajo. Se enviaron las invitaciones de colaboradores a los miembros del equipo.Se subió entrega de planilla de nombre de equipo y presentación de integrantes a las autoridades el ISPC. El nombre del equipo seleccionado fué "Easy Travel 2024". 
 
@@ -134,7 +132,7 @@ Planificación del Sprint
 
 ⭐**15/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Se sigue revisando documentación y material externo para afrontar el proyecto.
 
@@ -144,7 +142,7 @@ Planificación del Sprint
 
 ⭐**16/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Se incorpora al equipo Emmanuel Cantarino y Franco Agustín Trivini De Elejalde.Se editó formulario de equipo agregando a los nuevos integrantes. Uno de los miembros del equipo, Fernando Ramos, estaba con dengue. 
 
@@ -154,7 +152,7 @@ Planificación del Sprint
 
 ⭐**17/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Instalamos todos las mismas versiones del entorno de desarrollo requerido.
 
@@ -164,7 +162,7 @@ Planificación del Sprint
 
 ⭐**18/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Repaso de qué temas incluyen los stacks de FrontEnd, Backend para trabajar.Se estudió documentación externa de Angular17. 
 
@@ -174,7 +172,7 @@ Planificación del Sprint
 
 ⭐**19/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Aclaración de dudas generales en clase de Proyecto Integrador. 
 
@@ -182,9 +180,9 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: 👍
 
-⭐**20/04/2024** (Parte 6 borrar)
+⭐**20/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos ▪️ Franco Trivini
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Franco Trivini
 
 - [x] _Tareas Completadas_: Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo.
 
@@ -194,7 +192,7 @@ Planificación del Sprint
 
 ⭐**21/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Romina y Claudio comenzaron a realizar pruebas de diferentes logos que podrían identificar a nuestra aplicación, se propone por mayoría del equipo el cambio de nombre del proyecto. "Travel Dreams".
 
@@ -204,7 +202,7 @@ Planificación del Sprint
 
 ⭐**22/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Actualización y envío de formulario de equipo al ISPC presentando el nuevo nombre del proyecto "Travel Dreams".Algunas de las historias de usuaro que se plantaron en el excel del drive de trabajo, fueron creadas por Emanuel y Juan, asignandolás a todo el equipo para su posterior detalle. Emmanuel comenzó a trabajar en la creación de las Milestones del repositorio, y Kanban. Romina comentó que debíamos reacomodar el contenido del repositorio (estaban muchas carpetas y archivos del proyecto anterior, sueltos en la rama main), Teniendo que estar sólo las carpetas siguientes : Backend-FrontEnd-Documentación.  Se ordenó el repositorio tal como lo había mencionado Romina, con una carpeta adicional llamada "old" que contenía todo lo trabajado anteriormente por el proyecto anterior.
 
@@ -214,7 +212,7 @@ Planificación del Sprint
 
 ⭐**23/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz ▪️ Fernando Ramos
 
 - [x] _Tareas Completadas_: Se volvió a consultar de forma directa al integrante Fernando Ramos si recibió correctamente la invitación para colaborar en el repositorio, sin obtener ninguna respuesta.
 
@@ -224,7 +222,7 @@ Planificación del Sprint
 
 ⭐**24/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Romina comienza a trabajar sobre el readme del repositorio. Hay comunicación constante y fluida en el chat de WhatsApp, con al menos el 80% del grupo. 
 
@@ -234,7 +232,7 @@ Planificación del Sprint
 
  ⭐**25/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Se registro algunos inconvenientes en la clonación del proyecto en el equipo de Romina, quien luego pudo dar con la solución.Se eliminó la carpeta "old" que contenía información del proyecto anterior, y en su lugar, se especificó link de repositorio en el readme y wiki del repositorio para su eventual consulta, con el fin de mantener limpio nuestra área de trabajo y evitar exceso de información sin utilizar.
 
@@ -244,7 +242,7 @@ Planificación del Sprint
 
 ⭐**25/04/2024** 
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Romina Navarrete
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Romina Navarrete
 
 - [x] _Tareas Completadas_: Se procedió a limpiar el repositorio con toda la información del proyecto anterior, dejando detallado en el readme y wiki el enlace del contenido del mismo, para así mantener el orden y practicidad de nuestro trabajo. Se puso en común de qué forma abordar la nueva documentación, detallando los requerimientos y nuevo equipo de desarrolladores lo llevarán adelante.
 
@@ -254,7 +252,7 @@ Planificación del Sprint
 
 ⭐**25/04/2024** 
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Romina Navarrete
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Romina Navarrete
 
 - [x] _Tareas Completadas_: Definición de últimos detalles faltantes en el repositorio/documentación y tareas pendientes. 
 
@@ -264,7 +262,7 @@ Planificación del Sprint
 
 ⭐**26/04/2024**
 
-⭐ _Participantes_: Fernandez Claudio ▪️ Cantarino Emmanuel ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Puesta en punto y finalización de detalles de la documentación IEEE 830.
 
@@ -282,7 +280,7 @@ Planificación del Sprint
 
 ⭐**27/04/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detalles de los TK en el Kanban donde detallamos también algunos trabajos necesarios para el inicio/avance del proyecto.
 
