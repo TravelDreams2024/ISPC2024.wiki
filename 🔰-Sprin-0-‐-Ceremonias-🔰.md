@@ -95,11 +95,11 @@ _Bloqueadores_:
 
 ⭐**12/04/2024** (Parte 4 Borrar)
 
-_Tareas Completadas_: Aclaramos dudas participando en la clase
+_Tareas Completadas_: Aclaramos dudas participando en la clase.
 
 _Plan de Trabajo_: comenzamos a inspeccionar un poco los cambios que ofrece Angular 17, una de las tecnologías que vamos a utilizar. Se volvió a enfatizar la invitación de nuevos integrantes por no llegar con el mínimo de personas en el equipo. 
 
-_Bloqueadores_: dos.
+_Bloqueadores_: 
 
 ⭐**13/04/2024** (Parte 5 Borrar)
 
@@ -107,7 +107,9 @@ _Tareas Completadas_: La votación de horarios quedó en su mayoría, fin de sem
 
 _Plan de Trabajo_: Se mantuvo la consigna de continuar buscando nuevos integrantes para el proyecto.
 
-_Bloqueadores_:  
+_Bloqueadores_: 
+
+_Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, Soto Valenzuela Juan G.
 
 ⭐**14/04/2024**
 
@@ -165,6 +167,8 @@ _Plan de Trabajo_: Se sigue revisando documentación y material externo para afr
 
 _Bloqueadores_: 
 
+_Participantes_: Elías Oro, Natalia Gonzalez, Facundo Cascallares, Romina Navarrete, Claudio Fernandez, ,Franco Trivini, Emmanuel Cantarino, Soto Valenzuela Juan G.
+
 ⭐**21/04/2024**
 
 _Tareas Completadas_: Romina y Claudio comenzaron a realizar pruebas de diferentes logos que podrían identificar a nuestra aplicación, se propone por mayoría del equipo el cambio de nombre del proyecto. "Travel Dreams".
@@ -205,11 +209,13 @@ _Plan de Trabajo_: Romina dio inicio a la edición de la Wiki, descripción del 
 
 _Bloqueadores_: 
 
+_Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G.
+
 ⭐**25/04/2024** 
 
-_Tareas Completadas_: Definición de últimos detalles faltantes en el repositorio/documentación y tareas pendientes. Se procedió a limpiar el repositorio con toda la información del proyecto anterior, dejando detallado en el readme y wiki el enlace del contenido del mismo, para así mantener el orden y practicidad de nuestro trabajo. Se puso en común de qué forma abordar la nueva documentación, detallando los requerimientos y nuevo equipo de desarrolladores lo llevarán adelante.
+_Tareas Completadas_: Se procedió a limpiar el repositorio con toda la información del proyecto anterior, dejando detallado en el readme y wiki el enlace del contenido del mismo, para así mantener el orden y practicidad de nuestro trabajo. Se puso en común de qué forma abordar la nueva documentación, detallando los requerimientos y nuevo equipo de desarrolladores lo llevarán adelante.
 
-_Plan de Trabajo_: 
+_Plan de Trabajo_: Definición de últimos detalles faltantes en el repositorio/documentación y tareas pendientes. 
 
 _Bloqueadores_: 
 
@@ -223,13 +229,13 @@ _Plan de Trabajo_: Puesta en punto y finalización de detalles de la documentaci
 
 _Bloqueadores_: 
 
-_Participantes_: Facundo Cascallares, Claudio Fernandez, Romina Navarrete.
+_Participantes_: Facundo Cascallares, Emmanuel Cantarino, Claudio Fernandez, Romina Navarrete, Soto Valenzuela Juan G.
 
 ⭐**26/04/2024**
 
 _Tareas Completadas_: 
 
-_Plan de Trabajo_: Ajustes de detalles de la Wiki y Documentación IEEE 830.
+_Plan de Trabajo_: Claudio y Romina realizaron Ajustes de algunos detalles de detalles de la Wiki y Documentación IEEE 830.
 
 _Bloqueadores_: 
 
