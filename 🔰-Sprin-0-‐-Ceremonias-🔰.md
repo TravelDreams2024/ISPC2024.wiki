@@ -264,7 +264,7 @@ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernand
 
 Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
 
-https://ideaboardz.com/for/Retrospectiva/5286168
+[💡 Idea Boardz 💡](https://ideaboardz.com/for/Retrospectiva/5286168)
 
 _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
