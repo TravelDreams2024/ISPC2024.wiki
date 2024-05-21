@@ -275,5 +275,4 @@ Se identificó qué salió bien, qué salió mal y qué se puede mejorar en el p
 
 _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 
-
 </details>
