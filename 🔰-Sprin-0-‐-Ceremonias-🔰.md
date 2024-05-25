@@ -294,7 +294,7 @@ Corrección y detalle de Historias de Usuarios seleccionadas, se agregaron detal
 
 ⭐**27/04/2024**
 
-⭐_Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
+⭐ _Participantes: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G._
 
 Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
 
