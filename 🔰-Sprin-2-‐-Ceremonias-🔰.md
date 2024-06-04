@@ -7,7 +7,7 @@
 > Para facilitar la comprensión de los lectores de este _Registro de Ceremonias_, se establece hipotéticamente que el instituto _ISPC_ actúa como _Product Owner_, desempeñando el rol de intermediario entre el _Development Team_ y los _Stakeholders_, quienes representan la parte interesada en el proyecto..
 
 ***
-⭐**18/05/2024**
+⭐**20/05/2024**
 
 ⭐ _Participantes_: Elías Oro, Natalia Gonzalez, Romina Navarrete, Claudio Fernandez, Fernando Ariel Ortiz, Facundo Cascallares, Cantarino Emmanuel, Soto Valenzuela Juan G.
 ```
@@ -38,7 +38,7 @@ Planificación del Sprint
 
 <u> **NOTA</u>:**  Somos conscientes de que la _Ceremonia Daily Scrum_ debe llevarse a cabo diariamente, sin embargo, debido a las limitaciones de tiempo de los integrantes del equipo, hemos tratado de reunirnos en los días disponibles. En los casos en que no fue posible realizar la reunión, optamos por sustituirla con comunicación directa a través de WhatsApp entre los miembros del equipo. Este método demostró ser muy eficiente, logrando suplir las limitaciones de tiempo mencionadas.
 
-⭐**//2024**
+⭐**23/05/2024**
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
@@ -48,7 +48,7 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: Problemas con las migraciones en Django. Problemas para ignorar archivo .env
 
-⭐**//2024**
+⭐**26/05/2024**
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
@@ -58,7 +58,7 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: 👍   
 
-⭐**//2024**
+⭐**27/05/2024**
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
@@ -68,7 +68,7 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: 👍  Problemas para ignorar archivo .env
 
-⭐**//2024**
+⭐**29/05/2024**
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
@@ -78,7 +78,7 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: 👍Poblemas con merge. Problemas para Ejecutar el Servidor Django
 
-⭐**//2024**
+⭐**30/05/2024**
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
@@ -88,7 +88,7 @@ Planificación del Sprint
 
 - [x] _Bloqueadores_: 👍
 
-⭐**//2024**
+⭐**02/06/2024**
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
@@ -117,96 +117,6 @@ Planificación del Sprint
 - [x] _Plan de Trabajo_: 
 
 - [x] _Bloqueadores_: 👍
-
-⭐**//2024**
-
-⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
-
-- [x] _Tareas Completadas_: 
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍
-
-⭐**//2024**
-
-⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
-
-- [x] _Tareas Completadas_: 
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍
-
-⭐**//2024**
-
-⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
-
-- [x] _Tareas Completadas_:
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍
-
-⭐**//2024**
-
-⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
-
-- [x] _Tareas Completadas_: 
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍 
-
-⭐**//2024**
-
-⭐ _Participantes_: 
-
-- [x] _Tareas Completadas_:
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍 
-
-⭐**//2024**
-
-⭐ _Participantes_: 
-
-- [x] _Tareas Completadas_: 
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍 
-
-⭐**//2024**
-
-⭐ _Participantes_: 
-
-- [x] _Tareas Completadas_: 
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍 
-
-⭐**//2024**
-
-⭐ _Participantes_: 
-
-- [x] _Tareas Completadas_:
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍
-
-⭐**//2024**
-
-⭐ _Participantes_: 
-
-- [x] _Tareas Completadas_: 
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍 
 
 </details>
 
@@ -216,9 +126,9 @@ Planificación del Sprint
 
 <u> **NOTA</u>:** Sabemos que durante la ceremonia _Sprint Review_ se debe presentar el trabajo completado durante el sprint al propietario del producto y a otros interesados. Se discuten los elementos completados y se obtiene retroalimentación para futuras iteraciones, _entendemos que este proceso estaría representado en la propia devolución del sprint y las pertinentes rubricas_, por lo tanto aun en esta ceremonia continuamos realizando correcciones para mejorar nuestro proyecto.
 
-⭐**//2024**
+⭐**03/06/2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 AQUI AGREGAR EL TEXTO
 
@@ -229,9 +139,9 @@ AQUI AGREGAR EL TEXTO
 
 <summary> 4. Sprint Retrospective (Retrospectiva del Sprint) </summary>
 
-⭐**27/04/2024**
+⭐**03/06/2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 Adjuntamos el enlace al Tablero de Ideas para la Retrospectiva, donde hemos recopilado nuestro análisis retrospectivo del último sprint.
 
