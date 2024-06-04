@@ -42,11 +42,11 @@ Planificación del Sprint
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_:
+- [x] _Tareas Completadas_: Implementación Requirements, Implementación Django
 
-- [x] _Plan de Trabajo_: 
+- [x] _Plan de Trabajo_: Investigar sobre Apis
 
-- [x] _Bloqueadores_: 👍
+- [x] _Bloqueadores_: Problemas con las migraciones en Django. Problemas para ignorar archivo .env
 
 ⭐**//2024**
 
