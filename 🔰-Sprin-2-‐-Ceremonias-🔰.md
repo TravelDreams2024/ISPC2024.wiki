@@ -62,11 +62,11 @@ Planificación del Sprint
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_:
+- [x] _Tareas Completadas_: Configuramos las migraciones de la base de datos. Creamos un superusuario para acceder al panel de administración.
 
-- [x] _Plan de Trabajo_: 
+- [x] _Plan de Trabajo_: Api Rest usuarios, Autenticacion de usuarios, implementacion JWT
 
-- [x] _Bloqueadores_: 👍
+- [x] _Bloqueadores_: 👍  Problemas para ignorar archivo .env
 
 ⭐**//2024**
 
