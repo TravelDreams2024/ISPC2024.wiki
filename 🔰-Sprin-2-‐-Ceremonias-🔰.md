@@ -52,11 +52,11 @@ Planificación del Sprint
 
 ⭐ _Participantes_: 
 
-- [x] _Tareas Completadas_:
+- [x] _Tareas Completadas_: Migraciones de la base de datos. Superusuario para acceder al panel de administración.
 
-- [x] _Plan de Trabajo_: 
+- [x] _Plan de Trabajo_:  crear scripts para poblar base de datos,  visualizar la información en la web de django
 
-- [x] _Bloqueadores_: 👍
+- [x] _Bloqueadores_: 👍   
 
 ⭐**//2024**
 
