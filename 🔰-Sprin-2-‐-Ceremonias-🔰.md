@@ -40,7 +40,7 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Implementación Requirements, Implementación Django
 
@@ -50,7 +50,7 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Migraciones de la base de datos. Superusuario para acceder al panel de administración.
 
@@ -60,7 +60,7 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: Configuramos las migraciones de la base de datos. Creamos un superusuario para acceder al panel de administración.
 
@@ -70,7 +70,17 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] _Tareas Completadas_: destinos-details, componente de carrito
+
+- [x] _Plan de Trabajo_: Vistas Nosotros y carrito
+
+- [x] _Bloqueadores_: 👍Poblemas con merge. Problemas para Ejecutar el Servidor Django
+
+⭐**//2024**
+
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: 
 
@@ -80,27 +90,7 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
-
-- [x] _Tareas Completadas_: 
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍
-
-⭐**//2024**
-
-⭐ _Participantes_: 
-
-- [x] _Tareas Completadas_: 
-
-- [x] _Plan de Trabajo_: 
-
-- [x] _Bloqueadores_: 👍 
-
-⭐**//2024**
-
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: 
 
@@ -110,7 +100,17 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
+
+- [x] _Tareas Completadas_: 
+
+- [x] _Plan de Trabajo_: 
+
+- [x] _Bloqueadores_: 👍 
+
+⭐**//2024**
+
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_:
 
@@ -120,7 +120,7 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: 
 
@@ -130,7 +130,7 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: 
 
@@ -140,7 +140,7 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_:
 
@@ -150,7 +150,7 @@ Planificación del Sprint
 
 ⭐**//2024**
 
-⭐ _Participantes_: 
+⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
 - [x] _Tareas Completadas_: 
 
