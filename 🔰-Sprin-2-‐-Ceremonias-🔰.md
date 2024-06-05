@@ -82,11 +82,11 @@ Planificación del Sprint
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
-- [x] _Tareas Completadas_: 
+- [x] _Tareas Completadas_: Login y Registro
 
-- [x] _Plan de Trabajo_: 
+- [x] _Plan de Trabajo_: Correcciones a la Base de Datos
 
-- [x] _Bloqueadores_: 👍
+- [x] _Bloqueadores_: Nuevamente errores con la tabla migrations
 
 ⭐**02/06/2024**
 
