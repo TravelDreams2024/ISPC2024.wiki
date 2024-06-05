@@ -92,11 +92,11 @@ Planificación del Sprint
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
-- [x] _Tareas Completadas_: 
+- [x] _Tareas Completadas_: Funciones de los Roles y Api de la misma.  
 
-- [x] _Plan de Trabajo_: 
+- [x] _Plan de Trabajo_: Coneccion con el BackEND. 
 
-- [x] _Bloqueadores_: 👍 
+- [x] _Bloqueadores_: 👍 Problemas con Merge y problemas para Ejecutar el Servidor Django
 
 ⭐**//2024**
 
