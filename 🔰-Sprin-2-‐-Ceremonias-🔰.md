@@ -96,17 +96,17 @@ Planificación del Sprint
 
 - [x] _Plan de Trabajo_: Coneccion con el BackEND. 
 
-- [x] _Bloqueadores_: 👍 Problemas con Merge y problemas para Ejecutar el Servidor Django
+- [x] _Bloqueadores_: Problemas con Merge y problemas para Ejecutar el Servidor Django
 
 ⭐**//2024**
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
-- [x] _Tareas Completadas_: 
+- [x] _Tareas Completadas_: Mejora de Codigo, Resolucion de Problemas.
 
-- [x] _Plan de Trabajo_: 
+- [x] _Plan de Trabajo_: Conectar el backend con el frontend en Angular.
 
-- [x] _Bloqueadores_: 👍 
+- [x] _Bloqueadores_: Poblemas con merge. Problemas para Ejecutar el Servidor Django.
 
 ⭐**//2024**
 
