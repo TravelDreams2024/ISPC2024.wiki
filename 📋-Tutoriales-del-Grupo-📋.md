@@ -54,7 +54,7 @@ pip list
 ```
 **8) 📂 Posicionarse de aquí en adelante dentro de la carpeta BackEnd/DreamTravel**
 
-#️⃣#️⃣ Colocar contraseña del puerto de Workbench y Xamp #️⃣#️⃣
+**9) #️⃣#️⃣ Colocar contraseña del puerto de Workbench y Xamp #️⃣#️⃣ **
 
 En el archivo .env, que por convención en otros repos puede llamarse “.envexample” cargar esta información (Este paso se puede aplicar en cualquier paso de los anteriores) 
 
@@ -68,7 +68,7 @@ En el archivo .env, que por convención en otros repos puede llamarse “.envexa
 
 **9) 🐬 Workbench 🐬**
 
-Abrir Workbench y Verificar cual de estos 2 casos (Este paso se puede aplicar en cualquier paso de los anteriores) 
+Maximizar Workbench y Verificar en cual de estos 2 casos estas (Este paso se puede aplicar en cualquier paso de los anteriores) 
 
 -Si es por 1ra vez:
 ```powershell
