@@ -11,23 +11,23 @@
 > [!NOTE]
 >Este proceso sirve para trabajar con una base de datos que creó otra persona y además para  “subir la base de datos” a una simulación de servidor remoto en local host.
 
-1)  Abrir  XAMP en este orden:
+**1)  Abrir  XAMP en este orden:**
 
        1ro: Apache   
 
        2do: MySQL        
 
-2) Abrir Workbench 
+**2) 🐬 Abrir Workbench 🐬 ** 
 
-3) 📂 Posicionarse en la Carpeta “BackEnd” Hasta que se indique lo contrario
+**3) 📂 Posicionarse en la Carpeta “BackEnd” Hasta que se indique lo contrario**
 
-4) ⭕ PARA CREAR EL ENTORNO VIRTUAL ⭕
+**4) ⭕ PARA CREAR EL ENTORNO VIRTUAL ⭕**
 
 ```powershell
 python -m venv venv
 ```  
 
-5) 🟢    ACTIVAR TU ENTORNO VIRTUAL     🟢
+**5) 🟢    ACTIVAR TU ENTORNO VIRTUAL     🟢**
 
 ```powershell
 .\venv\Scripts\activate
@@ -39,7 +39,7 @@ python -m venv venv
 (venv) PS C:\Users\ISPC2024-BackEnd\DreamTravel>      
 ``
 
-6) 📋 INSTALAR EL REQUIREMENT.TXT 📋 
+**6) 📋 INSTALAR EL REQUIREMENT.TXT 📋 **
 
 Instalar los requisitos del proyecto:
 Una vez que el entorno virtual esté activado, instala los paquetes listados en requirements.txt usando pip:
@@ -47,12 +47,12 @@ Una vez que el entorno virtual esté activado, instala los paquetes listados en 
 ```powershell
 pip install -r requirements.txt
 ```
-7) 🔎 VERIFICAR SI EL CONTENIDO DE REQUIREMENT.TXT SE INSTALO BIEN  🔎 
+**7) 🔎 VERIFICAR SI EL CONTENIDO DE REQUIREMENT.TXT SE INSTALO BIEN  🔎 **
 
 ```powershell
 pip list
 ```
-8) 📂 Posicionarse de aquí en adelante dentro de la carpeta BackEnd/DreamTravel
+**8) 📂 Posicionarse de aquí en adelante dentro de la carpeta BackEnd/DreamTravel**
 
 #️⃣#️⃣ Proteger Nuestra Contraseña de la Base de Datos #️⃣#️⃣
 
@@ -66,7 +66,7 @@ En el archivo .env, que por convención en otros repos puede llamarse “.envexa
 'PASSWORD': 'tu_pasword_aqui',
 ``
 
-9) 🐬 Workbench 🐬 
+**9) 🐬 Workbench 🐬 **
 
 Abrir Workbench y Verificar cual de estos 2 casos (Este paso se puede aplicar en cualquier paso de los anteriores) 
 
@@ -77,18 +77,18 @@ use dreamtravel;
 ```
 -Si no es por 1ra vez: Eliminar la base de datos dreamtravel y después recién usar los comandos anteriores (Si estuviéramos en este caso, tendríamos un error al realizar la migración)
 
-10) 🔁 MIGRACIÓN EN BASE A LOS CAMBIOS EN LAS CLASES EN MODELS.PY 🔁
+**10) 🔁 MIGRACIÓN EN BASE A LOS CAMBIOS EN LAS CLASES EN MODELS.PY 🔁**
 
 ```powershell
 python manage.py makemigrations
 ```
 
-11) 🔁 EJECUTAR OPERACIONES DESCRIPTAS POR EL COMANDO MAKEMIGRATIOS  🔁
+**11) 🔁 EJECUTAR OPERACIONES DESCRIPTAS POR EL COMANDO MAKEMIGRATIOS  🔁**
 
 ```powershell
 python manage.py migrate
 ```
-12) 🦹‍♂️ CREAMOS EL SUPERUSER PARA PODER ENTRAR AL ADMIN de DJANGO 🦹‍♂️
+**12) 🦹‍♂️ CREAMOS EL SUPERUSER PARA PODER ENTRAR AL ADMIN de DJANGO 🦹‍♂️**
 
 Nota: Todo este proceso, sirve para utilizar la base de datos y las tablas que otra persona creo en su computadora, con workbench, esa persona creo un super usuario pero nosotros teneos que crear otro con el siguiente comando:
 
@@ -109,7 +109,7 @@ Nombre del Super Usuario
 #######
 ``
 
-13) 🚀 CORRER EL SERVIDOR DJANGO 🚀
+**13) 🚀 CORRER EL SERVIDOR DJANGO 🚀**
 
 ```powershell
 python manage.py runserver
