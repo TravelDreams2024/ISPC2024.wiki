@@ -17,7 +17,8 @@ Este proceso sirve para trabajar con una base de datos que creó otra persona y 
 
 4) ⭕PARA CREAR EL ENTORNO VIRTUAL ⭕
 
-```python -m venv venv
+```powershell
+python -m venv venv
 ```  
 
 🟢    ACTIVAR TU ENTORNO VIRTUAL     🟢
