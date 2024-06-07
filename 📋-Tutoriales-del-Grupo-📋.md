@@ -83,7 +83,7 @@ use dreamtravel;
 python manage.py makemigrations
 ```
 
-**11)🔁 EJECUTAR OPERACIONES DESCRIPTAS POR EL COMANDO MAKEMIGRATIOS 🔁**
+**11) 🔁 EJECUTAR OPERACIONES DESCRIPTAS POR EL COMANDO MAKEMIGRATIOS 🔁**
 
 ```powershell
 python manage.py migrate
