@@ -54,7 +54,7 @@ pip list
 ```
 **8) 📂 Posicionarse de aquí en adelante dentro de la carpeta BackEnd/DreamTravel**
 
-#️⃣#️⃣ Proteger Nuestra Contraseña de la Base de Datos #️⃣#️⃣
+#️⃣#️⃣ Colocar contraseña del puerto de Workbench y Xamp #️⃣#️⃣
 
 En el archivo .env, que por convención en otros repos puede llamarse “.envexample” cargar esta información (Este paso se puede aplicar en cualquier paso de los anteriores) 
 
