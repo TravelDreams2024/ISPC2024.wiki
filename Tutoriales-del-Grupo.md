@@ -99,7 +99,7 @@ python manage.py createsuperuser
 🦹‍♂️ USUARIO: 
 ``
 ``
-Nombre del Super Uusuario
+Nombre del Super Usuario
 ``
 
 ``
