@@ -54,7 +54,7 @@ pip list
 ```
 **8) 📂 Posicionarse de aquí en adelante dentro de la carpeta BackEnd/DreamTravel**
 
-**9) #️⃣#️⃣ Colocar contraseña del puerto de Workbench y Xamp #️⃣#️⃣ **
+**9) #️⃣#️⃣ Colocar contraseña del puerto de Workbench y Xamp #️⃣#️⃣**
 
 En el archivo .env, que por convención en otros repos puede llamarse “.envexample” cargar esta información (Este paso se puede aplicar en cualquier paso de los anteriores) 
 
@@ -66,7 +66,7 @@ En el archivo .env, que por convención en otros repos puede llamarse “.envexa
 'PASSWORD': 'tu_pasword_aqui',
 ``
 
-**9) 🐬 Workbench 🐬**
+**10) 🐬 Workbench 🐬**
 
 Maximizar Workbench y Verificar en cual de estos 2 casos estas (Este paso se puede aplicar en cualquier paso de los anteriores) 
 
@@ -77,18 +77,18 @@ use dreamtravel;
 ```
 -Si no es por 1ra vez: Eliminar la base de datos dreamtravel y después recién usar los comandos anteriores (Si estuviéramos en este caso, tendríamos un error al realizar la migración)
 
-**10) 🔁 MIGRACIÓN EN BASE A LOS CAMBIOS EN LAS CLASES EN MODELS.PY 🔁**
+**11) 🔁 MIGRACIÓN EN BASE A LOS CAMBIOS EN LAS CLASES EN MODELS.PY 🔁**
 
 ```powershell
 python manage.py makemigrations
 ```
 
-**11) 🔁 EJECUTAR OPERACIONES DESCRIPTAS POR EL COMANDO MAKEMIGRATIOS 🔁**
+**12) 🔁 EJECUTAR OPERACIONES DESCRIPTAS POR EL COMANDO MAKEMIGRATIOS 🔁**
 
 ```powershell
 python manage.py migrate
 ```
-**12) 🦹‍♂️ CREAMOS EL SUPERUSER PARA PODER ENTRAR AL ADMIN de DJANGO 🦹‍♂️**
+**13) 🦹‍♂️ CREAMOS EL SUPERUSER PARA PODER ENTRAR AL ADMIN de DJANGO 🦹‍♂️**
 
 Nota: Todo este proceso, sirve para utilizar la base de datos y las tablas que otra persona creo en su computadora, con workbench, esa persona creo un super usuario pero nosotros teneos que crear otro con el siguiente comando:
 
@@ -109,13 +109,13 @@ Nombre del Super Usuario
 #######
 ``
 
-**13) 🚀 CORRER EL SERVIDOR DJANGO 🚀**
+**14) 🚀 CORRER EL SERVIDOR DJANGO 🚀**
 
 ```powershell
 python manage.py runserver
 ```
 
-**14) 🛑  Cuando terminamos de trabajar con Django, debemos detener Django y el entorno Virtual  🛑**
+**15) 🛑  Cuando terminamos de trabajar con Django, debemos detener Django y el entorno Virtual  🛑**
 
 🛑  Para detener el Servidor Django  🛑:  Nos posicionamos en la consola en la que usamos el comando para ejecutarlo, hacemos clic como para escribir algo, y presionamos:
 ``
