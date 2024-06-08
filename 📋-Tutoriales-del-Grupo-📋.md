@@ -13,9 +13,13 @@
  
 **1)  Abrir  XAMP en este orden:**
 
-       1ro: Apache   
+``
+1ro: Apache
+``
 
-       2do: MySQL        
+``
+2do: MySQL
+``        
 
 **2) 🐬 Abrir Workbench 🐬** 
 
@@ -70,12 +74,14 @@ En el archivo .env, que por convención en otros repos puede llamarse “.envexa
 
 Maximizar Workbench y Verificar en cual de estos 2 casos estas (Este paso se puede aplicar en cualquier paso de los anteriores) 
 
--Si es por 1ra vez:
+**-Si es por 1ra vez:**
 ```powershell
 create database dreamtravel;
 use dreamtravel;
 ```
--Si no es por 1ra vez: Eliminar la base de datos dreamtravel y después recién usar los comandos anteriores (Si estuviéramos en este caso, tendríamos un error al realizar la migración)
+**-Si no es por 1ra vez:** 
+
+Eliminar la base de datos dreamtravel y después recién usar los comandos anteriores (Si ya tenemos las tablas en Workbench y en Django realizamos la migración, podríamos tener errores, es por esto que la eliminamos).
 
 **11) 🔁 MIGRACIÓN EN BASE A LOS CAMBIOS EN LAS CLASES EN MODELS.PY 🔁**
 
