@@ -112,11 +112,18 @@ Planificación del Sprint
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
-- [x] _Tareas Completadas_:
+- [x] _Tareas Completadas_: 
+* Merge de ramas personales en la de development, actualización unificación de la rama Main.
 
 - [x] _Plan de Trabajo_: 
+* Merge de ramas al development de forma paulatina, resolviendo conflictos.
+* Prueba de front y back antes de fusionar al main.
+* Merge de rama main con la de development.
+* Revisión y actualización de documentación.
+* Retrospectiva y cierre de sprint.
 
-- [x] _Bloqueadores_: 👍
+- [x] _Bloqueadores_: 
+* Resolución de conflictos de archivos.
 
 </details>
 
