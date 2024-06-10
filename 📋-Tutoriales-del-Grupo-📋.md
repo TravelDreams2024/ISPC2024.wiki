@@ -124,9 +124,8 @@ python manage.py runserver
 **15) 🛑  Cuando terminamos de trabajar con Django, debemos detener Django y el entorno Virtual  🛑**
 
 🛑  Para detener el Servidor Django  🛑:  Nos posicionamos en la consola en la que usamos el comando para ejecutarlo, hacemos clic como para escribir algo, y presionamos:
-``
-Ctrl + C
-``
+
+``Ctrl`` + ``C``
 
 🛑  Para Desactivar el entorno Virtual, en este caso “venv”  🛑: 
 
