@@ -102,7 +102,7 @@ Planificación del Sprint
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
-- [x] _Tareas Completadas_: Mejora de Codigo, Resolucion de Problemas.
+- [x] _Tareas Completadas_: Mejora de Código, Resolución de Problemas.
 
 - [x] _Plan de Trabajo_: Conectar el backend con el frontend en Angular.
 
@@ -137,7 +137,9 @@ Planificación del Sprint
 
 ⭐ _Participantes_: Claudio Fernandez ▪️ Emmanuel Cantarino ▪️ Elias Oro ▪️ Facundo Cascallares ▪️ Juan Gabriel Soto Valenzuela ▪️ Natalia González ▪️ Romina Navarrete ▪️ Fernando Ariel Ortiz
 
-AQUI AGREGAR EL TEXTO
+Pruebas del Producto.
+Debate técnico (A nivel Código) en el grupo sobre los diferentes problemas que nos quedaron sin resolver.
+Continuamos trabajando en completar el sprint de cara a la Defensa del proyecto.
 
 </details>
 
